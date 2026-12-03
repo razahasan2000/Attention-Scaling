@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Experiment artefacts (regenerable / machine-local) ---
+checkpoints/
+logs/*.log
+artifacts/
+cache/
+runs/
+
+# --- Data (downloaded or prepared locally; see docs/REPRODUCIBILITY.md) ---
+data/
+*.npz
+*.parquet
+
+# --- Model weights / large binaries ---
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# --- Notebooks / editors / OS ---
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# --- LaTeX / doc build intermediates (publication sources are kept out of
+#     this repository by policy; see docs/REVIEWER_ACTION_PLAN.md) ---
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
