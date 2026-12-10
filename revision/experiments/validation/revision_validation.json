@@ -1,0 +1,75 @@
+{
+ "checks": [
+  {
+   "check": "unique record keys",
+   "passed": true,
+   "detail": "248 records, 248 unique"
+  },
+  {
+   "check": "phase seed counts",
+   "passed": true,
+   "detail": "{'sst2ind': 75, 'gain32x': 12, 'gain': 72, 'bridge': 20, 'regime': 21, 'regime128': 21, 'lmgain': 18, 'stage1recon': 9}"
+  },
+  {
+   "check": "matched seeds in gain",
+   "passed": true,
+   "detail": "6 specs"
+  },
+  {
+   "check": "matched seeds in bridge",
+   "passed": true,
+   "detail": "5 specs"
+  },
+  {
+   "check": "matched seeds in regime",
+   "passed": true,
+   "detail": "1 specs"
+  },
+  {
+   "check": "matched seeds in regime128",
+   "passed": true,
+   "detail": "1 specs"
+  },
+  {
+   "check": "matched seeds in lmgain",
+   "passed": true,
+   "detail": "2 specs"
+  },
+  {
+   "check": "matched seeds in sst2ind",
+   "passed": true,
+   "detail": "1 specs"
+  },
+  {
+   "check": "matched seeds in stage1recon",
+   "passed": true,
+   "detail": "1 specs"
+  },
+  {
+   "check": "direction: g32 std-minus-dk negative (std worse at high gain)",
+   "passed": true,
+   "detail": "-0.0170"
+  },
+  {
+   "check": "aggregate JSON finite",
+   "passed": true,
+   "detail": "no NaN/inf"
+  },
+  {
+   "check": "original results.jsonl untouched (467)",
+   "passed": true,
+   "detail": "467 records"
+  },
+  {
+   "check": "v2 probes carry legacy + within-row sigma",
+   "passed": true,
+   "detail": "122 probed records"
+  },
+  {
+   "check": "SST-2 Holm = 1.000/1.000",
+   "passed": true,
+   "detail": "[1.0, 1.0]"
+  }
+ ],
+ "all_pass": true
+}

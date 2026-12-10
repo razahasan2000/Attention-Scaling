@@ -1,0 +1,20 @@
+{
+ "causal_invariance": {
+  "lm_standard": {
+   "max_abs_diff_positions_before_cut": 0.0,
+   "max_abs_diff_positions_at_or_after_cut": 0.2317194938659668,
+   "pass": true
+  },
+  "lm_dk": {
+   "max_abs_diff_positions_before_cut": 0.0,
+   "max_abs_diff_positions_at_or_after_cut": 0.1972362995147705,
+   "pass": true
+  },
+  "lm_temp": {
+   "max_abs_diff_positions_before_cut": 0.0,
+   "max_abs_diff_positions_at_or_after_cut": 0.20689916610717773,
+   "pass": true
+  }
+ },
+ "all_pass": true
+}

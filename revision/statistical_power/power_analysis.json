@@ -1,0 +1,92 @@
+{
+ "stage2_core_dk": {
+  "n_used": 25,
+  "observed_diff_pp": 0.010000000000000675,
+  "sd_diff_pp": 0.076376261582597,
+  "mde_80pct_n25_pp": 0.044605773837522684,
+  "ci_halfwidth_n25_pp": 0.03152657128456948,
+  "tost_margin_pp": 0.5,
+  "tost_equivalent": true,
+  "n_for_tost_80pct": 4
+ },
+ "stage2_core_temp": {
+  "n_used": 25,
+  "observed_diff_pp": -0.0019999999999997797,
+  "sd_diff_pp": 0.04995831595774005,
+  "mde_80pct_n25_pp": 0.029176988985046372,
+  "ci_halfwidth_n25_pp": 0.020621779289307578,
+  "tost_margin_pp": 0.5,
+  "tost_equivalent": true,
+  "n_for_tost_80pct": 4
+ },
+ "stage2_lm_dk": {
+  "n_used": 25,
+  "observed_diff_ppl": -0.005441683266585642,
+  "sd_diff_ppl": 0.5420106396319205,
+  "mde_80pct_n25_ppl": 0.3165486698089627,
+  "tost_margin_ppl": 43.64009252988624,
+  "tost_equivalent": true,
+  "n_for_tost_80pct": 4
+ },
+ "stage2_lm_temp": {
+  "n_used": 25,
+  "observed_diff_ppl": -0.001753186944661138,
+  "sd_diff_ppl": 0.34993665190100476,
+  "mde_80pct_n25_ppl": 0.20437233806312421,
+  "tost_margin_ppl": 43.64009252988624,
+  "tost_equivalent": true,
+  "n_for_tost_80pct": 4
+ },
+ "stage3_regime128_dk": {
+  "n_used": 3,
+  "observed_diff_pp": 0.4166666666666689,
+  "sd_diff_pp": 0.5387098786298014,
+  "mde_80pct_n3_pp": 1.758,
+  "ci_halfwidth_n3_pp": 1.338,
+  "mde_80pct_n5_pp": 0.906,
+  "ci_halfwidth_n5_pp": 0.669,
+  "mde_80pct_n7_pp": 0.686,
+  "ci_halfwidth_n7_pp": 0.498,
+  "mde_80pct_n12_pp": 0.479,
+  "ci_halfwidth_n12_pp": 0.342,
+  "mde_80pct_n20_pp": 0.356,
+  "ci_halfwidth_n20_pp": 0.252,
+  "mde_80pct_n30_pp": 0.285,
+  "ci_halfwidth_n30_pp": 0.201,
+  "n_to_detect_observed_80pct": 16,
+  "verdict": "detecting the observed 0.42-0.52 pp contrast at 80% power requires n ~= 16 matched seeds per variant (about 3.5-4 h of replica runtime per arm on the 2-core sandbox); this revision extends 3 -> 7 seeds and retains exploratory language, which the power analysis now quantifies"
+ },
+ "stage3_regime128_temp": {
+  "n_used": 3,
+  "observed_diff_pp": 0.5166666666666726,
+  "sd_diff_pp": 0.2428133714055588,
+  "mde_80pct_n3_pp": 0.793,
+  "ci_halfwidth_n3_pp": 0.603,
+  "mde_80pct_n5_pp": 0.408,
+  "ci_halfwidth_n5_pp": 0.301,
+  "mde_80pct_n7_pp": 0.309,
+  "ci_halfwidth_n7_pp": 0.225,
+  "mde_80pct_n12_pp": 0.216,
+  "ci_halfwidth_n12_pp": 0.154,
+  "mde_80pct_n20_pp": 0.16,
+  "ci_halfwidth_n20_pp": 0.114,
+  "mde_80pct_n30_pp": 0.129,
+  "ci_halfwidth_n30_pp": 0.091,
+  "n_to_detect_observed_80pct": 5,
+  "verdict": "detecting the observed 0.42-0.52 pp contrast at 80% power requires n ~= 16 matched seeds per variant (about 3.5-4 h of replica runtime per arm on the 2-core sandbox); this revision extends 3 -> 7 seeds and retains exploratory language, which the power analysis now quantifies"
+ },
+ "stage3_gain32_dk": {
+  "n_used_seeds": 8,
+  "observed_diff_pp": -1.3999999999999986,
+  "sd_diff_pp": 0.7960841664045358,
+  "mde_80pct_n8_pp": 0.9203009029661733,
+  "n_to_detect_observed_80pct": 5,
+  "ci_halfwidth_n8_pp": 0.6655430184923404
+ },
+ "stage1_agnews_dk": {
+  "n_used": 25,
+  "observed_diff_pp": 0.31,
+  "implied_sd_diff_pp": 0.20394736842105263,
+  "note": "per-seed records not preserved; implied SD from published dz"
+ }
+}
