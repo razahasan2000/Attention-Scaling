@@ -1,0 +1,79 @@
+name: Reviewer follow-up replacement (fresh evidence)
+on:
+  workflow_dispatch:
+  push:
+    branches: [reviewer-round-dec-2026-replacement]
+    paths: ['.github/workflows/reviewer-followup-replacement.yml']
+permissions:
+  contents: read
+concurrency:
+  group: reviewer-followup-replacement-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      data: ${{ steps.plan.outputs.data }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: python revision/reviewer_round_2026_12/replacement/matrix.py >> "$GITHUB_OUTPUT"
+  prepare:
+    needs: schedule
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: ${{ fromJSON(needs.schedule.outputs.data) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install torch==2.7.1+cpu --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install numpy==2.3.5 pandas==2.3.3 pyarrow==21.0.0
+      - name: Verify sources and prepare frozen split
+        run: python -u revision/reviewer_round_2026_12/replacement/prepare.py --dataset ${{ matrix.dataset }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: replacement-data-${{ matrix.dataset }}
+          path: revision/reviewer_round_2026_12/replacement/prepared/${{ matrix.dataset }}/
+          if-no-files-found: error
+          retention-days: 90
+  training:
+    needs: [schedule,prepare]
+    if: ${{ always() && needs.schedule.result == 'success' && needs.prepare.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJSON(needs.schedule.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: replacement-data-${{ matrix.prepared }}
+          path: revision/reviewer_round_2026_12/replacement/prepared/${{ matrix.prepared }}
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install torch==2.7.1+cpu --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install numpy==2.3.5
+      - name: Run matched variants
+        run: python -u revision/reviewer_round_2026_12/replacement/run_shard.py --dataset ${{ matrix.dataset }} --seed ${{ matrix.seed }}
+      - name: Archive raw outputs, including partial records on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: replacement-${{ matrix.dataset }}-${{ matrix.seed }}
+          path: revision/reviewer_round_2026_12/replacement/shards/${{ matrix.dataset }}-${{ matrix.seed }}/
+          retention-days: 90
+          if-no-files-found: warn
