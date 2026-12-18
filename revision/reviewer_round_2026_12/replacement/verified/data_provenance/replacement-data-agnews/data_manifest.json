@@ -1,0 +1,24 @@
+{
+  "dataset": "agnews",
+  "sources": {
+    "agnews_train.csv": {
+      "url": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv",
+      "sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e"
+    },
+    "agnews_test.csv": {
+      "url": "https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv",
+      "sha256": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+    }
+  },
+  "prepared": {
+    "agnews.indices.npz": "10582e048eff3c9add647dbe082566ed9165a6beb72b254d8f9aace35ce2c53f",
+    "agnews.meta.json": "e6b5e31e0274bcd0599d53fd5ca118ddfc13ac15ff488ee3d71e894e7b81439f",
+    "agnews.npz": "6d81b6a5cfaafecd01ef6c63744c2e39678f699b330531b1b5e0043d6cc086e7",
+    "agnews_big.indices.npz": "6e86debeb672e4c70f1d4d75460da5cb33496fff05f8b33fd9d9b066f92f9cee",
+    "agnews_big.meta.json": "c201532aa2effe5f2a523587fe125b54877d4fe628b178e7da18bb05e897ac32",
+    "agnews_big.npz": "07fdf36964796411115d356eab6096e17de62d24b655e453fe4519973a4b0642",
+    "agnews_big.vocab.json": "2b41f98751842bd0ff5ad50f85d52ea47a9b3ce06183d9857a7f0f5b4a139f13"
+  },
+  "numpy": "2.3.5",
+  "protocol": "fresh reconstruction; original historical split and checkpoints unavailable"
+}
