@@ -1,5 +1,5 @@
 {
-  "completed_records": 32,
+  "completed_records": 37,
   "summaries": [
     {
       "phase": "bridge",
@@ -91,6 +91,47 @@
       "sd_accuracy_pct": 0.8474686572375435,
       "softcaps": [
         0.0
+      ]
+    },
+    {
+      "phase": "stage1recon",
+      "variant": "dk",
+      "n": 1,
+      "seeds": [
+        1001
+      ],
+      "mean_accuracy_pct": 87.72368421052632,
+      "sd_accuracy_pct": null,
+      "softcaps": [
+        0
+      ]
+    },
+    {
+      "phase": "stage1recon",
+      "variant": "standard",
+      "n": 2,
+      "seeds": [
+        1001,
+        1002
+      ],
+      "mean_accuracy_pct": 87.4736842105263,
+      "sd_accuracy_pct": 0.33494531740415356,
+      "softcaps": [
+        0
+      ]
+    },
+    {
+      "phase": "stage1recon",
+      "variant": "temp",
+      "n": 2,
+      "seeds": [
+        1001,
+        1002
+      ],
+      "mean_accuracy_pct": 87.5,
+      "sd_accuracy_pct": 0.31633724421503334,
+      "softcaps": [
+        0
       ]
     }
   ],
@@ -251,6 +292,33 @@
       "first_mean_pct": 76.88125,
       "second_mean_pct": 78.68437499999999,
       "holm_t_p": 0.00026338203829397806
+    },
+    {
+      "contrast": "stage1recon standard minus temp",
+      "n": 2,
+      "expected": 25,
+      "complete": false,
+      "seeds": [
+        1001,
+        1002
+      ],
+      "mean_diff_pp": -0.026315789473692064,
+      "dz": -1.4142135623734768,
+      "ci95": [
+        -0.19350269389704805,
+        0.14087111494966392
+      ],
+      "p_t": 0.2951672353007978,
+      "p_wilcoxon_exact": 0.5,
+      "ci90": [
+        -0.10939146729836596,
+        0.056759888350981835
+      ],
+      "p_tost_lower": 0.00883966817330366,
+      "p_tost_upper": 0.007956089912025921,
+      "p_tost": 0.00883966817330366,
+      "first_mean_pct": 87.4736842105263,
+      "second_mean_pct": 87.5
     }
   ],
   "notes": "Only matched seed intersections shown for progress; incomplete contrasts not inferential conclusions. Gain32 extension exploratory. Stage1 fresh reconstruction not exact historical replication."

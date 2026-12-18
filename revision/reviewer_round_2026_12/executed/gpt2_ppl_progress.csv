@@ -1,5 +1,6 @@
 model,run_id,variant,tokens,requested_tokens,complete,ppl_on_completed_prefix,intervention_max_logit_difference
-gpt2-medium,gpt2-medium_batches,standard,508,20320,False,29.339810034894818,299.8462219238281
+gpt2-medium,gpt2-medium_batches,standard,20320,20320,True,36.145348221656675,299.8462219238281
+gpt2-medium,gpt2-medium_batches,dk,8128,20320,False,1868.4175873850322,299.8462219238281
 gpt2-medium,gpt2-medium_pilot_batches,standard,1016,1016,True,29.425424100671503,299.8462219238281
 gpt2-medium,gpt2-medium_pilot_batches,dk,1016,1016,True,1421.7840061610054,299.8462219238281
 gpt2-medium,gpt2-medium_pilot_batches,temp,1016,1016,True,39.461868069350494,299.8462219238281
