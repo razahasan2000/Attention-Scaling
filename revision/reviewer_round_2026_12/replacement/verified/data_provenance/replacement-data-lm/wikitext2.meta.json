@@ -1,0 +1,8 @@
+{
+ "name": "wikitext2",
+ "vocab": 5938,
+ "train_tokens": 96000,
+ "val_tokens": 40000,
+ "unk_rate_val": 0.169725,
+ "unk_rate_train": 0.05588541666666667
+}

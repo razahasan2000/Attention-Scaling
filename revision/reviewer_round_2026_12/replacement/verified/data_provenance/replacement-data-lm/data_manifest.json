@@ -1,0 +1,20 @@
+{
+  "dataset": "lm",
+  "sources": {
+    "wt2_train.parquet": {
+      "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/train-00000-of-00001.parquet",
+      "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+    },
+    "wt2_valid.parquet": {
+      "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+      "sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+    }
+  },
+  "prepared": {
+    "wikitext2.meta.json": "c7b75ffa62a9b0fd330b6bd14d3f68f36c6757d391e95aa07f53dc8007302023",
+    "wikitext2_train.npy": "16f529726cdfc1389577d41a81777b48bd25190769fab9fcdaf066443aba155c",
+    "wikitext2_valid.npy": "28bb7b0f83facc1123740f3cc95669141aebc58fec35f4c0ac4591a47d7cdb8c"
+  },
+  "numpy": "2.3.5",
+  "protocol": "fresh reconstruction; original historical split and checkpoints unavailable"
+}

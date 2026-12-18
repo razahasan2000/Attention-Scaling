@@ -1,0 +1,21 @@
+{
+  "dataset": "sst2",
+  "sources": {
+    "sst2_train.parquet": {
+      "url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb/data/train-00000-of-00001.parquet",
+      "sha256": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09"
+    },
+    "sst2_val.parquet": {
+      "url": "https://huggingface.co/datasets/stanfordnlp/sst2/resolve/8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb/data/validation-00000-of-00001.parquet",
+      "sha256": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529"
+    }
+  },
+  "prepared": {
+    "sst2_ind.indices.npz": "19c3cdcd243e36b2d226497401333502e0ced5e9dd3c98d250a95ef6217cac33",
+    "sst2_ind.meta.json": "f2d66edd677dd2a6f1ca168e5f994424c14bbb54ab6cf54fc3c3d2ed3153160e",
+    "sst2_ind.npz": "e1bb038ab406837f040b340eefff983159a1100535212223927f1b3490694032",
+    "sst2_ind.vocab.json": "7ecc15a3050418f751b2b51f4487c4a424152667d96e410ba13e2c9c69f8cf3f"
+  },
+  "numpy": "2.3.5",
+  "protocol": "fresh reconstruction; original historical split and checkpoints unavailable"
+}

@@ -1,0 +1,10 @@
+{
+ "name": "agnews",
+ "n_classes": 4,
+ "vocab": 7234,
+ "train": 2000,
+ "val": 500,
+ "test": 4000,
+ "seq": 64,
+ "unk_rate_test": 0.07125
+}
