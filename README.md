@@ -4,6 +4,8 @@
 
 This repository contains the implementation, configurations, experiment runners, tests, result records, analysis utilities, and figures for the study. The manuscript and supplementary material are intended for separate journal publication and are **not stored in this repository**.
 
+> **December 2026 reviewer revision (work in progress).** See [executed evidence and outstanding gates](revision/reviewer_round_2026_12/EXECUTION_STATUS.md), [fresh raw records](revision/reviewer_round_2026_12/fresh_runs/results.jsonl), and the [Stage-1 reconstruction workflow](https://github.com/razahasan2000/Attention-Scaling/actions/runs/50290509632). Original Stage-1 seed records/checkpoints and historical follow-up raw records are missing. Do not treat historical summaries as verified independently reproduced findings. The current revision is not ready to merge.
+
 ## 1. Research overview
 
 This study examines how the scaling divisor in Transformer self-attention affects attention distributions and downstream model behaviour. The key question is when changing the divisor becomes consequential, given the scale of the raw attention logits.
@@ -47,18 +49,20 @@ Here, $n$ is the number of positions attended to by that query after applying th
 
 ## 2. The operating-point relationship
 
-The manuscript defines the operating point using $\sigma$, the standard deviation of the raw attention logits **before scaling or division**. The logits used for this measurement must be restricted to valid, unmasked query-key positions.
-
-For two inverse-divisor coefficients $\beta_1$ and $\beta_2$, the second-order approximation derived in the manuscript and supplementary Section S17 is:
+For a fixed query row, let `z` contain only causally or otherwise mask-valid raw logits. The shift-invariant diagnostic is the square root of the query-weighted mean of the population within-row centred variances:
 
 $$
-D_{\mathrm{KL}}\!\left(P_{\beta_1}\,\middle\|\,P_{\beta_2}\right)
-\approx
-\frac{1}{2}(\beta_1-\beta_2)^2\sigma^2
-\left(1-\frac{1}{n}\right).
+\sigma_{\mathrm{wr}}^2 = \operatorname{mean}_{\rm valid\ queries,heads}\left[\frac{1}{n}\sum_j(z_j-\bar z)^2\right].
 $$
 
-The approximation assumes an attention row whose pre-softmax logits are approximately independent and identically distributed, with raw-logit variance $\sigma^2$. The factor $(1-1/n)$ is the finite-population correction. This is an approximation, not an exact identity: at larger logit scales, softmax saturation causes measured divergence to grow more slowly than the quadratic prediction.
+An entry-pooled standard deviation (or RMS) is not interchangeable with this statistic. Let $A(\beta)=\log\sum_j e^{\beta z_j}$ and $\delta=\beta_2-\beta_1$. The exact local expansion at fixed logits is
+
+$$
+D_{\mathrm{KL}}(P_{\beta_1}\|P_{\beta_1+\delta})=
+\tfrac12\delta^2\operatorname{Var}_{P_{\beta_1}}(z)+\tfrac16\delta^3\kappa_{3,P_{\beta_1}}(z)+O(\delta^4).
+$$
+
+The cubic coefficient is positive; the tilted third central moment can have either sign. Near uniformity, the tilted variance is approximated by the population within-row variance; for independent identically distributed logits of raw population variance $\sigma^2$, its expectation is $\sigma^2(1-1/n)$. Do not apply the factor again to a measured centred variance. Outside locality the approximation can fail, and neither its sign nor its magnitude predicts downstream accuracy differences. Larger divisors flatten attention on a fixed nonconstant row for positive inverse temperature.
 
 ### 2.1 Interpreting the thresholds
 
@@ -69,11 +73,11 @@ The supplementary material quantifies the operating point at which a divisor pai
 | Standard vs. $1/d_k$ | 0.98 | 3.10 |
 | Standard vs. $\tau=2$ | 1.61 | 5.10 |
 
-These are pair-specific thresholds for the stated $d_k$, $n$, and target divergence. They are not universal cut-offs for every model, head dimension, sequence length, or task. The practical recommendation is to measure and report the raw pre-division logit standard deviation, together with the attention-mask and sequence-length conditions.
+These are pair-specific thresholds for the stated $d_k$, $n$, and target divergence. They are not universal cut-offs for every model, head dimension, sequence length, or task. The reference thresholds use an i.i.d. raw population scale. For actual models, measure within-row centred dispersion, retain mask and horizon metadata, and verify exact KL where locality is doubtful.
 
 ## 3. Experimental programme
 
-The manuscript reports **787 completed runs** across three stages:
+The historical manuscript reports **787 core runs** across three stages; the original Stage-1 seed records and checkpoints are unavailable and are not independently verified:
 
 | Stage | Runs | Scope |
 |---|---:|---|
@@ -108,7 +112,7 @@ The original near-one WikiText-2 perplexity results came from a causal-mask leak
 |---|---:|---|
 | **gain** | 72 | AG News logit-gain sweep: six gain values, three variants, four seeds |
 | **regime** and **regime128** | 18 | Instrumented AG News training at two head dimensions |
-| **bridge** | 20 | QK-Norm and soft-cap stabiliser arms |
+| **bridge** | 20 | QK-Norm and historical cap-labelled arms (cap inactive; superseded by verified fresh cap runs) |
 | **lmgain** | 18 | WikiText-2 logit-gain experiments at sequence length 128 |
 | **frontier_gpt2.py** | 6 | Inference-time divisor swaps in GPT-2 and GPT-2-medium |
 | **Total** | **134** | |
@@ -117,7 +121,7 @@ The pretrained-model evaluations swap the divisor at inference time without retr
 
 ### 3.3 Results interpretation
 
-The results are conditional on the operating point and experimental regime. The manuscript reports a Stage 1 separation on AG News, while the binary sentiment comparisons are not statistically distinguishable in the primary 2-epoch comparisons. The Stage 2 reduced-scale replica does not reproduce the Stage 1 AG News separation. Stage 3 investigates this difference by measuring and manipulating the raw-logit operating point.
+The results are conditional on the operating point and experimental regime. The historical manuscript reports an unverified Stage 1 separation on AG News, which is excluded from the central empirical contribution pending independently completed reconstruction; the binary sentiment comparisons are not statistically distinguishable in the primary 2-epoch comparisons. The Stage 2 reduced-scale replica does not reproduce the Stage 1 AG News separation. Stage 3 investigates this difference by measuring and manipulating the raw-logit operating point.
 
 ## 4. Repository structure
 
@@ -230,7 +234,7 @@ Attention-Scaling/
 | [scripts/experiments/aggregate.py](scripts/experiments/aggregate.py) | Stage 2 result aggregation |
 | [scripts/experiments/agg_stage3.py](scripts/experiments/agg_stage3.py) | Stage 3 result aggregation |
 | [scripts/experiments/regime_law.py](scripts/experiments/regime_law.py) | Operating-point and divisor-law analysis |
-| [scripts/experiments/frontier_gpt2.py](scripts/experiments/frontier_gpt2.py) | GPT-2 and GPT-2-medium inference evaluation |
+| [scripts/experiments/frontier_gpt2.py](scripts/experiments/frontier_gpt2.py) | Historical GPT-2 inference summary (pooled/RMS statistic); use the corrected reviewer-round probe for within-row measurements |
 | [scripts/frontier/frontier_gpu_1b7b.py](scripts/frontier/frontier_gpu_1b7b.py) | Optional larger-model inference evaluation |
 | [results/results.jsonl](results/results.jsonl) | Stage 2 and Stage 3 training-run records |
 | [results/aggregate.json](results/aggregate.json) | Stage 2 aggregate statistics |

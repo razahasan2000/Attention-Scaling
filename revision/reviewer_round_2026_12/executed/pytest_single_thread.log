@@ -1,0 +1,53 @@
+....................................F................                    [100%]
+=================================== FAILURES ===================================
+______________ test_inter_head_cosine_similarity_shapes_and_range ______________
+
+    def test_inter_head_cosine_similarity_shapes_and_range():
+        """Guards the broadcasting bug (mixed (B,H,L*L) vs (B,H,L,1) shapes)."""
+        g = torch.Generator().manual_seed(14)
+        B, H, L = 2, 4, 6
+        logits = torch.randn(B, H, L, L, generator=g)
+        w = F.softmax(logits, dim=-1)
+>       sim = compute_inter_head_cosine_similarity(w)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_diagnostics.py:258: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+attention_weights = tensor([[[[0.0754, 0.0964, 0.4287, 0.2312, 0.0326, 0.1356],
+          [0.0549, 0.0881, 0.2725, 0.0765, 0.4890, 0.0191]...       [0.3228, 0.2815, 0.0583, 0.2113, 0.0468, 0.0793],
+          [0.1632, 0.0337, 0.2166, 0.0631, 0.1647, 0.3585]]]])
+
+    def compute_inter_head_cosine_similarity(attention_weights: torch.Tensor) -> torch.Tensor:
+        """
+        Compute inter-head cosine similarity for head diversity analysis.
+    
+        Args:
+            attention_weights: Attention weights of shape (batch_size, n_heads, seq_len, seq_len)
+    
+        Returns:
+            Cosine similarity matrix of shape (batch_size, n_heads, n_heads)
+        """
+        batch_size, n_heads, seq_len, _ = attention_weights.shape
+    
+        # Reshape to (batch_size, n_heads, seq_len * seq_len)
+        attention_flat = attention_weights.view(batch_size, n_heads, -1)
+    
+        # Normalize each head's attention distribution
+>       attention_norm = attention_flat / (attention_weights.sum(dim=-1, keepdim=True) + 1e-12)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       RuntimeError: The size of tensor a (4) must match the size of tensor b (6) at non-singleton dimension 2
+
+src/attention/scaling.py:283: RuntimeError
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_diagnostics.py::test_inter_head_cosine_similarity_shapes_and_range
+1 failed, 52 passed, 1 warning in 32.96s

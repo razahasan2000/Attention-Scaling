@@ -1,0 +1,40 @@
+{
+ "tests": [
+  {
+   "test": "T1 softmax invariance under per-row constant shift (valid rows)",
+   "passed": true,
+   "detail": "max |P1-P2| = 1.192e-07 over rows with >=1 valid key"
+  },
+  {
+   "test": "T2 within-row sigma invariance under per-row constant shift",
+   "passed": true,
+   "detail": "sigma_wr 1.640343 -> 1.640343"
+  },
+  {
+   "test": "T3 pooled sigma sensitivity to row-specific offsets",
+   "passed": true,
+   "detail": "pooled sigma 1.8370 -> 4.6407 (relative change 152.6%) \u2014 pooled diagnostic is NOT invariant"
+  },
+  {
+   "test": "T4 masked positions excluded from within-row diagnostic",
+   "passed": true,
+   "detail": "sigma_wr 1.640343 -> 1.640343 with garbage in masked cells"
+  },
+  {
+   "test": "T5a ragged/variable valid-key counts handled",
+   "passed": true,
+   "detail": "sigma_wr(finite) = 1.661486"
+  },
+  {
+   "test": "T5b ragged rows remain shift-invariant",
+   "passed": true,
+   "detail": "sigma_wr 1.661486 -> 1.661486"
+  },
+  {
+   "test": "T6 per-row KL invariant under row-wise constant shift (valid rows)",
+   "passed": true,
+   "detail": "max |KL1-KL2| = 1.639e-07 over valid rows"
+  }
+ ],
+ "all_pass": true
+}

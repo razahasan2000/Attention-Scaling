@@ -277,10 +277,10 @@ def compute_inter_head_cosine_similarity(attention_weights: torch.Tensor) -> tor
     batch_size, n_heads, seq_len, _ = attention_weights.shape
     
     # Reshape to (batch_size, n_heads, seq_len * seq_len)
-    attention_flat = attention_weights.view(batch_size, n_heads, -1)
+    attention_flat = attention_weights.reshape(batch_size, n_heads, -1)
     
     # Normalize each head's attention distribution
-    attention_norm = attention_flat / (attention_weights.sum(dim=-1, keepdim=True) + 1e-12)
+    attention_norm = torch.nn.functional.normalize(attention_flat, p=2, dim=-1, eps=1e-12)
     
     # Compute cosine similarity between heads
     attention_norm = attention_norm / (attention_norm.norm(dim=-1, keepdim=True) + 1e-12)

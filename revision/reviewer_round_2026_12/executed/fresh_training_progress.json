@@ -1,5 +1,5 @@
 {
-  "completed_records": 37,
+  "completed_records": 44,
   "summaries": [
     {
       "phase": "bridge",
@@ -96,12 +96,15 @@
     {
       "phase": "stage1recon",
       "variant": "dk",
-      "n": 1,
+      "n": 4,
       "seeds": [
-        1001
+        1001,
+        1002,
+        1003,
+        1004
       ],
-      "mean_accuracy_pct": 87.72368421052632,
-      "sd_accuracy_pct": null,
+      "mean_accuracy_pct": 87.5592105263158,
+      "sd_accuracy_pct": 0.22264982713152606,
       "softcaps": [
         0
       ]
@@ -109,13 +112,15 @@
     {
       "phase": "stage1recon",
       "variant": "standard",
-      "n": 2,
+      "n": 4,
       "seeds": [
         1001,
-        1002
+        1002,
+        1003,
+        1004
       ],
-      "mean_accuracy_pct": 87.4736842105263,
-      "sd_accuracy_pct": 0.33494531740415356,
+      "mean_accuracy_pct": 87.5953947368421,
+      "sd_accuracy_pct": 0.2559032939312757,
       "softcaps": [
         0
       ]
@@ -123,13 +128,15 @@
     {
       "phase": "stage1recon",
       "variant": "temp",
-      "n": 2,
+      "n": 4,
       "seeds": [
         1001,
-        1002
+        1002,
+        1003,
+        1004
       ],
-      "mean_accuracy_pct": 87.5,
-      "sd_accuracy_pct": 0.31633724421503334,
+      "mean_accuracy_pct": 87.57565789473685,
+      "sd_accuracy_pct": 0.22672723716807544,
       "softcaps": [
         0
       ]
@@ -294,31 +301,64 @@
       "holm_t_p": 0.00026338203829397806
     },
     {
-      "contrast": "stage1recon standard minus temp",
-      "n": 2,
+      "contrast": "stage1recon standard minus dk",
+      "n": 4,
       "expected": 25,
       "complete": false,
       "seeds": [
         1001,
-        1002
+        1002,
+        1003,
+        1004
       ],
-      "mean_diff_pp": -0.026315789473692064,
-      "dz": -1.4142135623734768,
+      "mean_diff_pp": 0.03618421052631149,
+      "dz": 0.48424799847901306,
       "ci95": [
-        -0.19350269389704805,
-        0.14087111494966392
+        -0.08271592686275255,
+        0.1550843479153755
       ],
-      "p_t": 0.2951672353007978,
-      "p_wilcoxon_exact": 0.5,
+      "p_t": 0.4042352688584969,
+      "p_wilcoxon_exact": 0.625,
       "ci90": [
-        -0.10939146729836596,
-        0.056759888350981835
+        -0.051740363490779914,
+        0.12410878454340289
       ],
-      "p_tost_lower": 0.00883966817330366,
-      "p_tost_upper": 0.007956089912025921,
-      "p_tost": 0.00883966817330366,
-      "first_mean_pct": 87.4736842105263,
-      "second_mean_pct": 87.5
+      "p_tost_lower": 0.00036662586544582404,
+      "p_tost_upper": 0.0005631385222690078,
+      "p_tost": 0.0005631385222690078,
+      "first_mean_pct": 87.5953947368421,
+      "second_mean_pct": 87.5592105263158,
+      "holm_t_p": 0.8084705377169938
+    },
+    {
+      "contrast": "stage1recon standard minus temp",
+      "n": 4,
+      "expected": 25,
+      "complete": false,
+      "seeds": [
+        1001,
+        1002,
+        1003,
+        1004
+      ],
+      "mean_diff_pp": 0.019736842105260166,
+      "dz": 0.35687321357307517,
+      "ci95": [
+        -0.0682656162565966,
+        0.10773930046711694
+      ],
+      "p_t": 0.5269014735477472,
+      "p_wilcoxon_exact": 0.625,
+      "ci90": [
+        -0.04533943815675702,
+        0.08481312236727735
+      ],
+      "p_tost_lower": 0.000164392979422505,
+      "p_tost_upper": 0.00020799125040059773,
+      "p_tost": 0.00020799125040059773,
+      "first_mean_pct": 87.5953947368421,
+      "second_mean_pct": 87.57565789473685,
+      "holm_t_p": 0.8084705377169938
     }
   ],
   "notes": "Only matched seed intersections shown for progress; incomplete contrasts not inferential conclusions. Gain32 extension exploratory. Stage1 fresh reconstruction not exact historical replication."

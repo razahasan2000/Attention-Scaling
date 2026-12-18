@@ -1,0 +1,92 @@
+[
+  {
+    "artifact": "stage1-seed-1001.zip",
+    "sha256": "5367ec66bec7598a18fed7ef08192c5bfcb1e09c8112eb37262aeb448a1ef75a",
+    "seed": 1001,
+    "records": 3,
+    "overlap_local": [
+      [
+        1001,
+        "standard",
+        true
+      ],
+      [
+        1001,
+        "dk",
+        true
+      ],
+      [
+        1001,
+        "temp",
+        true
+      ]
+    ]
+  },
+  {
+    "artifact": "stage1-seed-1002.zip",
+    "sha256": "fcadc6c7e220ba1afc2f44472b7405e701e8f08fa43dae9246c07575257a96c1",
+    "seed": 1002,
+    "records": 3,
+    "overlap_local": [
+      [
+        1002,
+        "standard",
+        true
+      ],
+      [
+        1002,
+        "dk",
+        true
+      ],
+      [
+        1002,
+        "temp",
+        true
+      ]
+    ]
+  },
+  {
+    "artifact": "stage1-seed-1003.zip",
+    "sha256": "18644e2818123977f66cb74db1cb2d87cc647b1e1d75dea7711a30f6c121ace1",
+    "seed": 1003,
+    "records": 3,
+    "overlap_local": [
+      [
+        1003,
+        "standard",
+        true
+      ],
+      [
+        1003,
+        "dk",
+        true
+      ],
+      [
+        1003,
+        "temp",
+        true
+      ]
+    ]
+  },
+  {
+    "artifact": "stage1-seed-1005.zip",
+    "sha256": "810a1102b47fef2ccee635ab80e1ad354ff09d9c54cfc5145b64a4052ff40382",
+    "seed": 1005,
+    "records": 3,
+    "overlap_local": []
+  },
+  {
+    "artifact": "stage1-seed-1006.zip",
+    "sha256": "6f03045457ce972591ed36a9b0fabe713d0e4d67b4fa22c98e7eddb264f0e247",
+    "seed": 1006,
+    "records": 3,
+    "overlap_local": []
+  },
+  {
+    "artifact": "stage1-seed-1009.zip",
+    "sha256": "b2417aad0cfb4655e913e1aa0e3bb90bc60db60a4b552be3f9d3122294a12625",
+    "seed": 1009,
+    "records": 3,
+    "overlap_local": []
+  }
+]
