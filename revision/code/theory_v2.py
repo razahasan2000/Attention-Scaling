@@ -38,8 +38,8 @@ RESULTS = {"derivation_check": {}, "higher_order": {}, "correlated": {},
 #   T''_b(j) = -Var_{P_b}[z]
 #   T'''_b(j)= -kappa3_{P_b}[z]   (central third moment derivative)
 # Taylor log P_b2(j) around b1 at fixed z, then E over P_b1:
-#   KL(P_b1||P_b2) = 0.5 (b2-b1)^2 Var_{P_b1}[z] - (b2-b1)^3/6 E_{P_b1}[(z-mu)^3]
-#                    - (b2-b1)^4/24 E_{P_b1}[(z-mu)^4 dVar/db term] - ...
+#   KL(P_b1||P_b2) = 0.5 (b2-b1)^2 Var_{P_b1}[z] + (b2-b1)^3/6 E_{P_b1}[(z-mu)^3]
+#                    + (b2-b1)^4/24 kappa4_{P_b1}[z] + ...
 # Verified below against exact KL to O(1e-12) at small b-sigma.
 # ---------------------------------------------------------------------------
 
@@ -76,7 +76,7 @@ def verify_second_order(sigma=0.6, n=64, reps=4000, b1=1.0, db=0.2):
     out = {
         "mean_KL": float(np.mean(vals)), "mean_second_order": float(np.mean(var_terms)) * 0.5 * db ** 2,
         "mean_residual": float(np.mean(errs)),
-        "mean_cubic_term": float(-db ** 3 / 6 * np.mean([softmax_var(rng.normal(0, sigma, n), b1)[1] for _ in range(reps)])),
+        "mean_cubic_term": float(db ** 3 / 6 * np.mean([softmax_var(rng.normal(0, sigma, n), b1)[1] for _ in range(reps)])),
         "relative_residual_pct": float(100 * np.mean(errs) / np.mean(vals)),
     }
     return out
@@ -142,8 +142,8 @@ def mc_within_row(sigma, n, rho=0.0, dist="gaussian", reps=200000):
         b1, b2 = pairs[k]
         law_raw = 0.5 * (b2 - b1) ** 2 * sigma ** 2 * (1 - 1 / n)
         law_wr = 0.5 * (b2 - b1) ** 2 * out["mean_within_row_var"]
-        # second + cubic correction: KL ~ 0.5 db^2 s2r - db^3/6 * kappa3_row
-        law_cubic = law_wr - (b2 - b1) ** 3 / 6.0 * out["mean_central_third_moment"]
+        # second + cubic correction: KL ~ 0.5 db^2 s2r + db^3/6 * kappa3_row
+        law_cubic = law_wr + (b2 - b1) ** 3 / 6.0 * out["mean_central_third_moment"]
         out[k] = {"KL_MC": float(klv.mean()), "KL_sd": float(klv.std()),
                   "law_raw_sigma": float(law_raw), "law_within_row": float(law_wr),
                   "law_within_row_cubic": float(max(law_cubic, 0.0)),
