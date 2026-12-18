@@ -1,0 +1,38 @@
+{
+  "matched_seed_state_hashes": [
+    {
+      "seed": 1001,
+      "initial_state_sha256": "1477261087d5a8ad2e60dcbb862b8a4397907dc4db124f0b691ecc9bb048302f"
+    },
+    {
+      "seed": 1002,
+      "initial_state_sha256": "9c764be5d53fdeb850cea1316cdd5c234411d843648786d4a14cbe516d354c0d"
+    },
+    {
+      "seed": 1003,
+      "initial_state_sha256": "174f855a6e57b0e2391690c6d63582516658a92c77ebb9b0454f42f54092a8be"
+    },
+    {
+      "seed": 1004,
+      "initial_state_sha256": "482abf99beb27899932055dcbd7842ef382dc8e01bfeafb45ce4fef756fbeeb7"
+    },
+    {
+      "seed": 1005,
+      "initial_state_sha256": "ada1e6c41fdf76757531255ea650e472a933d37aa28c4a5f45fe8c5823d9b12a"
+    },
+    {
+      "seed": 1006,
+      "initial_state_sha256": "228d7c01775781e7ad96010650facaea0a8498e31e0faad63dfc9f27681d4d9b"
+    },
+    {
+      "seed": 1007,
+      "initial_state_sha256": "0d1d59b4f0a3aca65af46ee682cd953fac33d6142c421457a2a31431d7b9dc88"
+    },
+    {
+      "seed": 1008,
+      "initial_state_sha256": "97b93edcf5e1018dd2332f8d3b57cf51a3d644e1eb5b7628e0d6a23039c3d891"
+    }
+  ],
+  "softcap_forward_max_absolute_difference": 0.09128832817077637,
+  "torch": "2.7.1+cpu"
+}

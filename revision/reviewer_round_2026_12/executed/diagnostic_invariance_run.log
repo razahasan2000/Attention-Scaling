@@ -1,0 +1,7 @@
+[PASS] T1 softmax invariance under per-row constant shift (valid rows): max |P1-P2| = 1.192e-07 over rows with >=1 valid key
+[PASS] T2 within-row sigma invariance under per-row constant shift: sigma_wr 1.640343 -> 1.640343
+[PASS] T3 pooled sigma sensitivity to row-specific offsets: pooled sigma 1.8370 -> 4.6407 (relative change 152.6%) — pooled diagnostic is NOT invariant
+[PASS] T4 masked positions excluded from within-row diagnostic: sigma_wr 1.640343 -> 1.640343 with garbage in masked cells
+[PASS] T5a ragged/variable valid-key counts handled: sigma_wr(finite) = 1.661486
+[PASS] T5b ragged rows remain shift-invariant: sigma_wr 1.661486 -> 1.661486
+[PASS] T6 per-row KL invariant under row-wise constant shift (valid rows): max |KL1-KL2| = 1.639e-07 over valid rows

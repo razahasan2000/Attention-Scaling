@@ -26,9 +26,9 @@ import torch.nn.functional as F
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 # route all new records to the revision results file - MUST precede the
 # common import because common.RESULTS_DIR is fixed at import time
-os.environ["AS_RESULTS"] = os.path.join(REPO, "revision", "experiments", "raw_results")
+os.environ.setdefault("AS_RESULTS", os.path.join(REPO, "revision", "reviewer_round_2026_12", "fresh_runs"))
 LIVE_ROOT = os.environ.get("AS_LIVE_ROOT",
-            os.path.dirname(REPO))  # dir holding data/ and scripts/
+            REPO)  # dir holding data/ and scripts/
 sys.path.insert(0, os.path.join(LIVE_ROOT, "scripts", "experiments"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import diag_v2 as D
@@ -286,7 +286,7 @@ def jobs_for(phase):
                 for v in C.VARIANTS:
                     J.append(("lmgain", "wikitext2", v, 32, s, f"s128_g{g}"))
     elif phase == "stage1recon":
-        for s in (1001, 1002, 1003):
+        for s in range(1001, 1026):
             for v in C.VARIANTS:
                 J.append(("stage1recon", "agnews_stage1", v, 32, s, ""))
     elif phase == "sst2ind":

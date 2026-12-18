@@ -124,10 +124,10 @@ class Attention(nn.Module):
 
 class Block(nn.Module):
     def __init__(self, d_model, n_heads, d_ff, dropout, variant,
-                 qk_norm=False, logit_gain=1.0):
+                 qk_norm=False, logit_gain=1.0, softcap=0.0):
         super().__init__()
         self.norm1 = nn.LayerNorm(d_model)
-        self.attn = Attention(variant, d_model // n_heads)
+        self.attn = Attention(variant, d_model // n_heads, softcap=softcap)
         self.Wq = nn.Linear(d_model, d_model, bias=False)
         self.Wk = nn.Linear(d_model, d_model, bias=False)
         self.Wv = nn.Linear(d_model, d_model, bias=False)
@@ -195,7 +195,7 @@ class Transformer(nn.Module):
         self.drop = nn.Dropout(dropout)
         self.layers = nn.ModuleList(
             [Block(d_model, n_heads, d_ff, dropout, variant,
-                   qk_norm=qk_norm, logit_gain=logit_gain) for _ in range(n_layers)])
+                   qk_norm=qk_norm, logit_gain=logit_gain, softcap=softcap) for _ in range(n_layers)])
         self.final = nn.LayerNorm(d_model)
         if task == "classification":
             self.head = nn.Linear(d_model, n_classes)

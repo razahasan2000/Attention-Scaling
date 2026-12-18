@@ -1,0 +1,9 @@
+seed,variant,bridge_accuracy,gain_accuracy,accuracy_identical,recorded_softcap,bridge_wall_s,gain_wall_s
+1001,standard,0.77075,0.77075,True,0.0,29.7,27.5
+1001,dk,0.78175,0.78175,True,0.0,28.4,29.8
+1002,standard,0.76925,0.76925,True,0.0,27.6,27.1
+1002,dk,0.783,0.783,True,0.0,27.1,29.2
+1003,standard,0.7735,0.7735,True,0.0,27.1,27.5
+1003,dk,0.7985,0.7985,True,0.0,26.4,26.7
+1004,standard,0.759,0.759,True,0.0,25.7,27.1
+1004,dk,0.76525,0.76525,True,0.0,26.0,28.4

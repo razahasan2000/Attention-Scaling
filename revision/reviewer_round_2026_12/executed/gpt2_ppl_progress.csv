@@ -1,0 +1,10 @@
+model,run_id,variant,tokens,requested_tokens,complete,ppl_on_completed_prefix,intervention_max_logit_difference
+gpt2-medium,gpt2-medium_batches,standard,20320,20320,True,36.145348221656675,299.8462219238281
+gpt2-medium,gpt2-medium_batches,dk,20320,20320,True,1517.5804115440997,299.8462219238281
+gpt2-medium,gpt2-medium_batches,temp,20320,20320,True,47.72001031457629,299.8462219238281
+gpt2-medium,gpt2-medium_pilot_batches,standard,1016,1016,True,29.425424100671503,299.8462219238281
+gpt2-medium,gpt2-medium_pilot_batches,dk,1016,1016,True,1421.7840061610054,299.8462219238281
+gpt2-medium,gpt2-medium_pilot_batches,temp,1016,1016,True,39.461868069350494,299.8462219238281
+gpt2,gpt2_batches,standard,20320,20320,True,49.30213079042574,223.84498596191406
+gpt2,gpt2_batches,dk,20320,20320,True,5374.06687885244,223.84498596191406
+gpt2,gpt2_batches,temp,20320,20320,True,83.34058847359701,223.84498596191406

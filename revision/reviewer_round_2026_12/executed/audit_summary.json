@@ -1,0 +1,19 @@
+{
+  "source_sha256": "614c170d43df79829a15ed3b8590ecaf081f9fac889a82b415d5410b045c03b1",
+  "record_count": 467,
+  "comparisons": 40,
+  "cap_records": 8,
+  "cap_all_match_and_disabled": true,
+  "theory_row_evaluations": 184320,
+  "synthetic_cap_max_attention_difference": 0.42820680455484483,
+  "causal_entropy_ceilings": {
+    "64": 3.205753116916269,
+    "128": 3.8781678006813878
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "limitations": "Archived observational reanalysis, synthetic mathematical checks; no newly trained models. Per-family Holm across the two divisor comparisons, not across all exploratory families. PPL margin 5% of observed standard mean (historical convention); negative PPL difference favours standard."
+}

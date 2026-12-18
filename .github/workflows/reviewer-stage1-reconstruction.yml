@@ -1,0 +1,42 @@
+name: Reviewer Stage-1 reconstruction (25 matched seeds)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - reviewer-round-dec-2026-audit
+    paths:
+      - '.github/workflows/reviewer-stage1-reconstruction.yml'
+permissions:
+  contents: read
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        seed: [1001,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,1014,1015,1016,1017,1018,1019,1020,1021,1022,1023,1024,1025]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install torch==2.7.1+cpu --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install numpy==2.3.5 scipy==1.17.0 pandas
+      - name: Retrieve frozen AG News source
+        run: |
+          mkdir -p data/raw data/proc
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/train.csv -o data/raw/agnews_train.csv
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/mhjabreel/CharCnn_Keras/master/data/ag_news_csv/test.csv -o data/raw/agnews_test.csv
+      - name: Run three matched variants
+        run: python -u revision/reviewer_round_2026_12/run_stage1_seed.py --seed ${{ matrix.seed }}
+      - name: Retain raw shard and provenance
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage1-seed-${{ matrix.seed }}
+          path: revision/reviewer_round_2026_12/stage1_shards/${{ matrix.seed }}/
+          retention-days: 90

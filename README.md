@@ -4,6 +4,8 @@
 
 This repository contains the implementation, configurations, experiment runners, tests, result records, analysis utilities, and figures for the study. The manuscript and supplementary material are intended for separate journal publication and are **not stored in this repository**.
 
+> **December 2026 reviewer audit.** All 25 jobs and 75 fresh Stage-1-scale records are verified. See [executed evidence](revision/reviewer_round_2026_12/EXECUTION_STATUS.md), [Stage-1 results](revision/reviewer_round_2026_12/executed/stage1_verified_report.md), [raw archives](revision/reviewer_round_2026_12/remote_shards/), and [reviewer tables](revision/reviewer_round_2026_12/executed/reviewer_tables.md). The original per-seed Stage-1/checkpoint and 248 historical follow-up records are unavailable; unsupported claims are withdrawn from central inference, not silently recovered.
+
 ## 1. Research overview
 
 This study examines how the scaling divisor in Transformer self-attention affects attention distributions and downstream model behaviour. The key question is when changing the divisor becomes consequential, given the scale of the raw attention logits.
@@ -47,18 +49,20 @@ Here, $n$ is the number of positions attended to by that query after applying th
 
 ## 2. The operating-point relationship
 
-The manuscript defines the operating point using $\sigma$, the standard deviation of the raw attention logits **before scaling or division**. The logits used for this measurement must be restricted to valid, unmasked query-key positions.
-
-For two inverse-divisor coefficients $\beta_1$ and $\beta_2$, the second-order approximation derived in the manuscript and supplementary Section S17 is:
+For a fixed query row, let `z` contain only causally or otherwise mask-valid raw logits. The shift-invariant diagnostic is the square root of the query-weighted mean of the population within-row centred variances:
 
 $$
-D_{\mathrm{KL}}\!\left(P_{\beta_1}\,\middle\|\,P_{\beta_2}\right)
-\approx
-\frac{1}{2}(\beta_1-\beta_2)^2\sigma^2
-\left(1-\frac{1}{n}\right).
+\sigma_{\mathrm{wr}}^2 = \operatorname{mean}_{\rm valid\ queries,heads}\left[\frac{1}{n}\sum_j(z_j-\bar z)^2\right].
 $$
 
-The approximation assumes an attention row whose pre-softmax logits are approximately independent and identically distributed, with raw-logit variance $\sigma^2$. The factor $(1-1/n)$ is the finite-population correction. This is an approximation, not an exact identity: at larger logit scales, softmax saturation causes measured divergence to grow more slowly than the quadratic prediction.
+An entry-pooled standard deviation (or RMS) is not interchangeable with this statistic. Let $A(\beta)=\log\sum_j e^{\beta z_j}$ and $\delta=\beta_2-\beta_1$. The exact local expansion at fixed logits is
+
+$$
+D_{\mathrm{KL}}(P_{\beta_1}\|P_{\beta_1+\delta})=
+\tfrac12\delta^2\operatorname{Var}_{P_{\beta_1}}(z)+\tfrac16\delta^3\kappa_{3,P_{\beta_1}}(z)+O(\delta^4).
+$$
+
+The cubic coefficient is positive; the tilted third central moment can have either sign. Near uniformity, the tilted variance is approximated by the population within-row variance; for independent identically distributed logits of raw population variance $\sigma^2$, its expectation is $\sigma^2(1-1/n)$. Do not apply the factor again to a measured centred variance. Outside locality the approximation can fail, and neither its sign nor its magnitude predicts downstream accuracy differences. Larger divisors flatten attention on a fixed nonconstant row for positive inverse temperature.
 
 ### 2.1 Interpreting the thresholds
 
@@ -69,11 +73,11 @@ The supplementary material quantifies the operating point at which a divisor pai
 | Standard vs. $1/d_k$ | 0.98 | 3.10 |
 | Standard vs. $\tau=2$ | 1.61 | 5.10 |
 
-These are pair-specific thresholds for the stated $d_k$, $n$, and target divergence. They are not universal cut-offs for every model, head dimension, sequence length, or task. The practical recommendation is to measure and report the raw pre-division logit standard deviation, together with the attention-mask and sequence-length conditions.
+These are pair-specific thresholds for the stated $d_k$, $n$, and target divergence. They are not universal cut-offs for every model, head dimension, sequence length, or task. The reference thresholds use an i.i.d. raw population scale. For actual models, measure within-row centred dispersion, retain mask and horizon metadata, and verify exact KL where locality is doubtful.
 
 ## 3. Experimental programme
 
-The manuscript reports **787 completed runs** across three stages:
+The historical manuscript reports **787 core runs** across three stages; the original Stage-1 seed records and checkpoints are unavailable and are not independently verified:
 
 | Stage | Runs | Scope |
 |---|---:|---|
@@ -108,7 +112,7 @@ The original near-one WikiText-2 perplexity results came from a causal-mask leak
 |---|---:|---|
 | **gain** | 72 | AG News logit-gain sweep: six gain values, three variants, four seeds |
 | **regime** and **regime128** | 18 | Instrumented AG News training at two head dimensions |
-| **bridge** | 20 | QK-Norm and soft-cap stabiliser arms |
+| **bridge** | 20 | QK-Norm and historical cap-labelled arms (cap inactive; superseded by verified fresh cap runs) |
 | **lmgain** | 18 | WikiText-2 logit-gain experiments at sequence length 128 |
 | **frontier_gpt2.py** | 6 | Inference-time divisor swaps in GPT-2 and GPT-2-medium |
 | **Total** | **134** | |
@@ -117,7 +121,7 @@ The pretrained-model evaluations swap the divisor at inference time without retr
 
 ### 3.3 Results interpretation
 
-The results are conditional on the operating point and experimental regime. The manuscript reports a Stage 1 separation on AG News, while the binary sentiment comparisons are not statistically distinguishable in the primary 2-epoch comparisons. The Stage 2 reduced-scale replica does not reproduce the Stage 1 AG News separation. Stage 3 investigates this difference by measuring and manipulating the raw-logit operating point.
+The verified 25-seed fresh AG News reconstruction gives 87.660526%, 87.641053%, and 87.640526% for standard, reciprocal, and temperature scaling, respectively. Standard-minus-alternative differences are +0.019474 and +0.020000 percentage points. Both Holm-adjusted paired t tests have p=0.058722; both TOST comparisons meet the ±0.5 pp equivalence margin. This does not reproduce the original 91.23% or +0.31 pp claims. The archived four-seed gain-32 and fresh eight-seed analyses are kept separate; the extension is exploratory. Historical cap-labelled records had inactive caps; fresh active-cap results supersede them. Fixed-row KL sensitivity does not predict downstream accuracy direction or magnitude.
 
 ## 4. Repository structure
 
@@ -230,7 +234,7 @@ Attention-Scaling/
 | [scripts/experiments/aggregate.py](scripts/experiments/aggregate.py) | Stage 2 result aggregation |
 | [scripts/experiments/agg_stage3.py](scripts/experiments/agg_stage3.py) | Stage 3 result aggregation |
 | [scripts/experiments/regime_law.py](scripts/experiments/regime_law.py) | Operating-point and divisor-law analysis |
-| [scripts/experiments/frontier_gpt2.py](scripts/experiments/frontier_gpt2.py) | GPT-2 and GPT-2-medium inference evaluation |
+| [scripts/experiments/frontier_gpt2.py](scripts/experiments/frontier_gpt2.py) | Historical GPT-2 inference summary (pooled/RMS statistic); use the corrected reviewer-round probe for within-row measurements |
 | [scripts/frontier/frontier_gpu_1b7b.py](scripts/frontier/frontier_gpu_1b7b.py) | Optional larger-model inference evaluation |
 | [results/results.jsonl](results/results.jsonl) | Stage 2 and Stage 3 training-run records |
 | [results/aggregate.json](results/aggregate.json) | Stage 2 aggregate statistics |
@@ -355,7 +359,18 @@ python -m pytest tests/
 
 The tests cover attention scaling, causal masking, configuration handling, data preparation, head-dimension grids, early stopping, gradient paths, and seed matching.
 
-### 7.6 Existing figures and legacy figure-generation utility
+### 7.6 Verify the reviewer evidence and regenerate tables
+
+Run the read-only verification (requires NumPy and SciPy) from the repository root:
+
+```bash
+python revision/reviewer_round_2026_12/verify_release_evidence.py
+python revision/reviewer_round_2026_12/render_verified_tables.py
+```
+
+The check recomputes the 25-seed results from the archived ZIPs, verifies their hashes and the immutable 467-record original file, and checks fresh gain and cap counts. No paid runner or training is needed.
+
+### 7.7 Existing figures and legacy figure-generation utility
 
 The publication figures are already stored in [figures/](figures/). The current scripts/generate_figures.py utility expects legacy statistical-analysis JSON files under results/statistical_tests/; those files are not part of the current Stage 2/Stage 3 result layout. It should not be treated as the figure-generation step for the current replica pipeline.
 
@@ -372,7 +387,7 @@ python scripts/experiments/frontier_gpt2.py \
   --seqlen 128
 ```
 
-The results are written to results/frontier_gpt2.json.
+The historical results are written to results/frontier_gpt2.json. The corrected fresh intervention, baseline within-row diagnostics and full matched perplexity results are in revision/reviewer_round_2026_12; the fresh results use distinct inference samples and must not be mixed with historical pooled diagnostics.
 
 ### 8.2 Larger pretrained decoder models
 
@@ -393,7 +408,7 @@ The script can load WikiText-2 validation data through the Hugging Face datasets
 
 The current results/results.jsonl contains **467 run records**: 339 Stage 2 records and 128 Stage 3 matched-seed training records. The six pretrained GPT-2 evaluations are stored separately in results/frontier_gpt2.json.
 
-The manuscript's Stage 1 contributes a further 314 runs to the reported total of 787. Those Stage 1 runs are not represented as individual records in the current results/results.jsonl. The Stage 2 and Stage 3 files should therefore not be described as a complete per-run archive of all 787 experiments.
+The historical manuscript reported a further 314 Stage-1 runs in its manifest, but their individual raw records are unavailable. The 75 new reconstruction records and 32 fresh gain/cap records are archived separately; the historical 248 follow-up file is missing. Those Stage 1 runs are not represented as individual records in the current results/results.jsonl. The Stage 2 and Stage 3 files should therefore not be described as a complete per-run archive of all 787 experiments.
 
 The Stage 1 WikiText-2 values used the earlier v1 masking protocol and are superseded by the corrected causal-mask Stage 2 language-modelling results. They should not be interpreted as valid autoregressive language-modelling results.
 

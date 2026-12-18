@@ -1,0 +1,93 @@
+{
+  "source_sha256": "614c170d43df79829a15ed3b8590ecaf081f9fac889a82b415d5410b045c03b1",
+  "record_count": 467,
+  "comparisons": 40,
+  "cap_records": 8,
+  "cap_all_match_and_disabled": true,
+  "theory_row_evaluations": 184320,
+  "synthetic_cap_max_attention_difference": 0.42820680455484483,
+  "causal_entropy_ceilings": {
+    "64": 3.205753116916269,
+    "128": 3.8781678006813878
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "limitations": "Archived observational reanalysis, synthetic mathematical checks; no newly trained models. Per-family Holm across the two divisor comparisons, not across all exploratory families. PPL margin 5% of observed standard mean (historical convention); negative PPL difference favours standard."
+}
+[
+  {
+    "phase": "gain",
+    "dataset": "agnews",
+    "dk": 32,
+    "spec": "g32",
+    "arm": "",
+    "variant": "dk",
+    "n": 4,
+    "metric": "test_acc",
+    "unit": "percentage points",
+    "standard_mean": 76.8125,
+    "alternative_mean": 78.21249999999999,
+    "mean_diff": -1.3999999999999986,
+    "sd_diff": 0.7960841664045359,
+    "dz": -1.758608020459709,
+    "ci95_lower": -2.6667475570344865,
+    "ci95_upper": -0.13325244296551064,
+    "ci90_lower": -2.336737684120561,
+    "ci90_upper": -0.4632623158794361,
+    "p_t": 0.03899512125081902,
+    "p_wilcoxon_exact": 0.125,
+    "margin": 0.5,
+    "tost_lower": 0.9455906984216542,
+    "tost_upper": 0.00873527999328898,
+    "p_tost": 0.9455906984216542,
+    "equivalent": false,
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004
+    ],
+    "p_t_holm": 0.03899512125081902,
+    "p_wilcoxon_exact_holm": 0.25,
+    "p_tost_holm": 1.0
+  },
+  {
+    "phase": "gain",
+    "dataset": "agnews",
+    "dk": 32,
+    "spec": "g32",
+    "arm": "",
+    "variant": "temp",
+    "n": 4,
+    "metric": "test_acc",
+    "unit": "percentage points",
+    "standard_mean": 76.8125,
+    "alternative_mean": 78.33749999999999,
+    "mean_diff": -1.5249999999999986,
+    "sd_diff": 0.3862210075418876,
+    "dz": -3.948516445819185,
+    "ci95_lower": -2.1395638092373144,
+    "ci95_upper": -0.910436190762683,
+    "ci90_lower": -1.9794591984506973,
+    "ci90_upper": -1.0705408015492999,
+    "p_t": 0.004232140504101296,
+    "p_wilcoxon_exact": 0.125,
+    "margin": 0.5,
+    "tost_lower": 0.9934717047869353,
+    "tost_upper": 0.0009258587451541377,
+    "p_tost": 0.9934717047869353,
+    "equivalent": false,
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004
+    ],
+    "p_t_holm": 0.008464281008202592,
+    "p_wilcoxon_exact_holm": 0.25,
+    "p_tost_holm": 1.0
+  }
+]
