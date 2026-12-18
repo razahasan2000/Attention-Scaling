@@ -427,3 +427,9 @@ Please cite the associated article using its final published bibliographic detai
 ## 13. License
 
 This project is released under the [MIT License](LICENSE).
+
+## December 2026 follow-up replacement verification
+
+[Workflow 50359706583](https://github.com/razahasan2000/Attention-Scaling/actions/runs/50359706583) completed 44 jobs. All 42 original artifact sizes and SHA-256 digests were independently checked; 39 training ZIPs contain 207 unique fresh records with matched initialization and verified frozen-data manifests. See the [verified replacement evidence](revision/reviewer_round_2026_12/replacement/verified/reviewer_tables.md) and its raw artifacts, comparison CSVs and figures. Processed dataset snapshots are retained privately; split indices and manifests are included here. Together with the earlier 75 Stage-1 reconstructed runs and 32 fresh gain/cap runs, this is 314 distinct fresh training runs; the original 467 archived historical records are unchanged. The historical 314 Stage-1 and 248 follow-up records remain unavailable. These are fresh replacements, not historical recovery.
+
+SST-2 and both reconstructed seven-seed regime endpoints meet the ±0.5 pp equivalence margin; the regime-128 superiority claim is not supported. Fresh QK-Norm is inconclusive at that margin. LM gain contrasts meet the manuscript 5% PPL margin but not the stricter ±1 PPL sensitivity. Gain-32 exploratory eight-seed t contrasts favour alternatives across the 12-comparison family, but exact signed-rank Holm results are nonsignificant. No universal scaling recommendation is warranted.
