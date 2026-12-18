@@ -22,3 +22,7 @@ Each shard contains exactly one dataset and seed group, with raw JSONL, code/dat
 Aggregate using `python revision/reviewer_round_2026_12/replacement/aggregate.py <extracted-shard-directory> <new-output.json> --scope full` (or targeted). The code computes paired t, exact signed-rank with integer correctness contrasts, paired effect sizes, 95%/90% CI, Holm and TOST (0.5 percentage point accuracy; 1 perplexity unit as documented replica margin), and flags zero-variance parametric tests as undefined. It separately reports the fresh ten-comparison gain family; do not combine with old gains without validating raw provenance. The longer-regime trajectories are exploratory; no post hoc change to the 7-seed sample or choice of endpoints.
 
 Do not describe these runs as recovered historical data or claim reviewer acceptance. Only after artifact validation should results, figures, manuscript and response be revised.
+
+## Execution attempt 1 — 18 December 2026
+
+Run 50358683834: all 3 data preparations passed; all 39 training shards failed before training at instrumentation because QK normalization is a Block property, not an Attention property. No experiment completion is credited. Failure artifacts/logs are retained separately. The retry fixes this instrumentation, asserts actual layer normalization modules, and gates the full matrix on a real-Torch smoke test of six model families. No scientific configuration, seed, input data or statistical endpoint was changed.

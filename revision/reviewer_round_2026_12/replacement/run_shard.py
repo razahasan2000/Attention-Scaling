@@ -10,6 +10,16 @@ ROOT=BASE.parents[2]
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def dump(p,x):p.write_text(json.dumps(x,indent=2,allow_nan=False))
 
+def model_controls(model):
+    """Inspect the actual Block flags and instantiated normalizers, not Attention."""
+    blocks=list(model.layers)
+    assert blocks
+    qk=[bool(b.qk_norm) for b in blocks]
+    assert all(flag == (hasattr(b,'qnorm') and hasattr(b,'knorm')) for flag,b in zip(qk,blocks))
+    cap=[float(b.attn.softcap) for b in blocks]
+    assert len(set(qk))==len(set(cap))==1
+    return {'qk_norm':qk[0],'softcap':cap[0]}
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('--dataset',required=True);p.add_argument('--seed',type=int,required=True);a=p.parse_args()
     plan=jobs(a.dataset,a.seed); data=BASE/'prepared'/({'gain':'agnews','regime':'agnews'}.get(a.dataset,a.dataset))
@@ -41,8 +51,11 @@ def main():
             h=hashlib.sha256()
             for k,t in m.state_dict().items():h.update(k.encode());h.update(t.detach().numpy().tobytes())
             init[group][v]=h.hexdigest()
-            builds[str(active)]={'requested':requested,'actual':kw,'initial_sha256':h.hexdigest(),'qk_norm':bool(m.layers[0].attn.qk_norm),'softcap':float(m.layers[0].attn.softcap)}
-            if active[0]=='bridge':assert m.layers[0].attn.qk_norm
+            controls=model_controls(m)
+            assert controls['qk_norm']==bool(kw.get('qk_norm',False))
+            assert controls['softcap']==float(kw.get('softcap',0.0))
+            builds[str(active)]={'requested':requested,'actual':kw,'initial_sha256':h.hexdigest(),**controls}
+            if active[0]=='bridge':assert controls['qk_norm']
         dump(out/'initialization.json',builds)
         return models
     C.build_matched=instrumented
