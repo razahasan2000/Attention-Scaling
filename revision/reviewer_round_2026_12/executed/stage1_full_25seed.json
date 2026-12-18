@@ -1,0 +1,4865 @@
+{
+  "status": "75 completed fresh reconstructions; not original historical checkpoint recovery",
+  "comparisons": [
+    {
+      "variant": "dk",
+      "n": 25,
+      "standard_mean_pct": 87.66052631578945,
+      "alternative_mean_pct": 87.64105263157897,
+      "mean_diff_pp": 0.01947368421052488,
+      "dz": 0.4001949317854239,
+      "ci95": [
+        -0.0006123816736131119,
+        0.03955975009466287
+      ],
+      "ci90": [
+        0.0028232098044840975,
+        0.03612415861656566
+      ],
+      "p_t": 0.05682789136837074,
+      "p_wilcoxon_exact": 0.16769957542419434,
+      "p_tost_lower": 9.337127265634546e-27,
+      "p_tost_upper": 5.963080326116454e-26,
+      "p_tost": 5.963080326116454e-26,
+      "seeds": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025
+      ],
+      "paired_differences_pp": [
+        -0.013157894736849585,
+        -0.03947368421053454,
+        0.07894736842105488,
+        0.11842105263157521,
+        0.052631578947355706,
+        0.013157894736849585,
+        0.013157894736849585,
+        -0.013157894736849585,
+        0.0657894736842195,
+        -0.02631578947368496,
+        0.013157894736849585,
+        0.06578947368420529,
+        0.0,
+        -0.03947368421052033,
+        0.013157894736835374,
+        0.06578947368420529,
+        -0.02631578947368496,
+        0.11842105263157521,
+        -0.013157894736849585,
+        0.013157894736849585,
+        -0.013157894736849585,
+        0.09210526315789025,
+        -0.013157894736849585,
+        0.0,
+        -0.03947368421052033
+      ],
+      "p_t_holm": 0.05872241568310797,
+      "p_wilcoxon_exact_holm": 0.16769957542419434,
+      "p_tost_holm": 5.963080326116454e-26
+    },
+    {
+      "variant": "temp",
+      "n": 25,
+      "standard_mean_pct": 87.66052631578945,
+      "alternative_mean_pct": 87.64052631578949,
+      "mean_diff_pp": 0.01999999999999943,
+      "dz": 0.4633801782457631,
+      "ci95": [
+        0.002183971964951844,
+        0.03781602803504702
+      ],
+      "ci90": [
+        0.005231288171311943,
+        0.03476871182868692
+      ],
+      "p_t": 0.029361207841553986,
+      "p_wilcoxon_exact": 0.0379633903503418,
+      "p_tost_lower": 5.231714291060863e-28,
+      "p_tost_upper": 3.525507619283083e-27,
+      "p_tost": 3.525507619283083e-27,
+      "seeds": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025
+      ],
+      "paired_differences_pp": [
+        -0.013157894736849585,
+        -0.03947368421053454,
+        0.05263157894736992,
+        0.07894736842105488,
+        0.03947368421052033,
+        -0.03947368421052033,
+        0.03947368421053454,
+        0.013157894736835374,
+        0.0657894736842195,
+        0.02631578947368496,
+        -0.013157894736835374,
+        0.05263157894736992,
+        -0.013157894736835374,
+        -0.02631578947368496,
+        0.03947368421052033,
+        0.03947368421052033,
+        0.013157894736849585,
+        0.11842105263157521,
+        0.013157894736835374,
+        -0.03947368421052033,
+        0.0,
+        0.10526315789472562,
+        -0.013157894736849585,
+        0.0,
+        0.0
+      ],
+      "p_t_holm": 0.05872241568310797,
+      "p_wilcoxon_exact_holm": 0.0759267807006836,
+      "p_tost_holm": 7.051015238566166e-27
+    }
+  ],
+  "provenance": [
+    {
+      "seed": 1001,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "085a7708945546bce2f82b59aee9aa8f227e111582bccb334934365007e291a7",
+        "dk": "085a7708945546bce2f82b59aee9aa8f227e111582bccb334934365007e291a7",
+        "temp": "085a7708945546bce2f82b59aee9aa8f227e111582bccb334934365007e291a7"
+      },
+      "epoch_orders_sha256": {
+        "0": "6d9e06cd427e39aaadfd55e9094ed80ca8e844f876d8b12419ca687d41c64c75",
+        "1": "3d912c5abc34743a3cc641b64e98a7ba3fd6e54605a4df67fb71c70cd53478d5"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "558968addf99db12cf0e9af8a35302facaefe7b07421c0368f05d113d10e4136"
+    },
+    {
+      "seed": 1002,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "629a627ce2cc67e4c4b9c9157c63d200071be3406f35f591d18fe8aa8894e077",
+        "dk": "629a627ce2cc67e4c4b9c9157c63d200071be3406f35f591d18fe8aa8894e077",
+        "temp": "629a627ce2cc67e4c4b9c9157c63d200071be3406f35f591d18fe8aa8894e077"
+      },
+      "epoch_orders_sha256": {
+        "0": "947adb74e4a80667934728bb57e43d2a9ede4a18c221b09c80df93f9dcb10227",
+        "1": "b155f2754d7f556c07861b72dfe103491707aa338ad6d6234ba15b8065f38521"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "7c5550051b3ee61fe29419b9f2460b47adb0309c73c260d924572f382d2b2c2d"
+    },
+    {
+      "seed": 1003,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "01a1cad9954c1498a48712e49ca6e9e422310f69037c5933e4d01d51bc5d43a3",
+        "dk": "01a1cad9954c1498a48712e49ca6e9e422310f69037c5933e4d01d51bc5d43a3",
+        "temp": "01a1cad9954c1498a48712e49ca6e9e422310f69037c5933e4d01d51bc5d43a3"
+      },
+      "epoch_orders_sha256": {
+        "0": "fd45db9b16dd2462d0e13c8a42fb60c0803fdabd0a55f169b3fefad1f5ac6813",
+        "1": "fc2b3c0bc0e85a855651369c5a46a40175851dbc3f31a0bb9113913a4144096d"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "9e3021aa17aee7a192906ab7df97f083808da27cba857336de438a44a38a9fd8"
+    },
+    {
+      "seed": 1004,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "528f629358397e97e273c6cac760ca652a58dccf851b8ff92c4bd97226519739",
+        "dk": "528f629358397e97e273c6cac760ca652a58dccf851b8ff92c4bd97226519739",
+        "temp": "528f629358397e97e273c6cac760ca652a58dccf851b8ff92c4bd97226519739"
+      },
+      "epoch_orders_sha256": {
+        "0": "efb511b7e3b55a736c4a0f57debbe02adeb05aa0c28c94ac03aff0be9341c081",
+        "1": "d0c5205880aae54c15b33996080b6a1a7dec2dcc64910f1add21e55def72c0c3"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "e0e69f72aa7d1c0b2b912a0c9b21ac38475343e70afafa08350316bd6f2620e2"
+    },
+    {
+      "seed": 1005,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "eddf57376a7ec274a43ed4263c7338f0b707ef5f63a3691ab834d731a9127880",
+        "dk": "eddf57376a7ec274a43ed4263c7338f0b707ef5f63a3691ab834d731a9127880",
+        "temp": "eddf57376a7ec274a43ed4263c7338f0b707ef5f63a3691ab834d731a9127880"
+      },
+      "epoch_orders_sha256": {
+        "0": "357caa565647619412cddefd6a0bdb69263e8f8537d637396b62135a0a06c181",
+        "1": "e0ae279853962bfcc468741b8a082f952f255393f78de3ff2acc62b41d2298cb"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "43cc124ffaea90b14319b3ce8b0aa3fad7d11a35c0fc96358b83eecd352de2c2"
+    },
+    {
+      "seed": 1006,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "d7ffd68bab558ba24cad5fa7ecab79d1452b3b13d118e7a330a32d3b6a0d010a",
+        "dk": "d7ffd68bab558ba24cad5fa7ecab79d1452b3b13d118e7a330a32d3b6a0d010a",
+        "temp": "d7ffd68bab558ba24cad5fa7ecab79d1452b3b13d118e7a330a32d3b6a0d010a"
+      },
+      "epoch_orders_sha256": {
+        "0": "baa9e851cd0ba227eee975900d6fa1e575d1b31701060bcfe1462426ea5c58e5",
+        "1": "8a18deba9149c0e17929eeeaa872c631508b77be161e7579241650b908a04eae"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "434288d62e39e2310fc4275143ca3a7224ce6e280c8c55a2c4b616bcd734ddd5"
+    },
+    {
+      "seed": 1007,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "e0515ee88a692a00bde23da2f765b0daf5a505422a91c10d90d2764731e39140",
+        "dk": "e0515ee88a692a00bde23da2f765b0daf5a505422a91c10d90d2764731e39140",
+        "temp": "e0515ee88a692a00bde23da2f765b0daf5a505422a91c10d90d2764731e39140"
+      },
+      "epoch_orders_sha256": {
+        "0": "f47ce5c226ae08a1a2a937eee330698ad1da12260928673b26714f3f24bdfc9e",
+        "1": "322d5cd5385ba25cfb65dfa8a5aa93a0195f30017702618254e2925356970437"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "f65b222770b5dea09133c69e4e135306741e11e15f9bc1d32a9bab5d8a689906"
+    },
+    {
+      "seed": 1008,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "ed5fe1d4041eb3e075c7ca7c3c55d847ae01bcb9b12726373e19219af4017543",
+        "dk": "ed5fe1d4041eb3e075c7ca7c3c55d847ae01bcb9b12726373e19219af4017543",
+        "temp": "ed5fe1d4041eb3e075c7ca7c3c55d847ae01bcb9b12726373e19219af4017543"
+      },
+      "epoch_orders_sha256": {
+        "0": "afd6fc0fe9d2403775bedaf4dc7a5910c40dcfb0ea9c6b9967ed9ea7755dd8b1",
+        "1": "2c21d60afa16fcf4aad0ac12b07d4e9ca5d9b343671d5347d00d6c42db701b6b"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "fb28923676ba4e6b4473871717e743d2c0944161ee1c39f9f324208b4ec21acc"
+    },
+    {
+      "seed": 1009,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "ef3dbcb2ab4a9e59a67b7331be5c80a3e92cd1258bfca7647812ba7f1469efaa",
+        "dk": "ef3dbcb2ab4a9e59a67b7331be5c80a3e92cd1258bfca7647812ba7f1469efaa",
+        "temp": "ef3dbcb2ab4a9e59a67b7331be5c80a3e92cd1258bfca7647812ba7f1469efaa"
+      },
+      "epoch_orders_sha256": {
+        "0": "68668d2c31893632766773718eb29b7ec590aa3035a6ca09f18b3fa444e5512a",
+        "1": "c8f0033b366caa24b8606b48b553b44d69100fac5b5ce15d9bc7765187a73984"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "470d4df9a60f970b7ed1de4a9a83a772b22f71ef169c514f706a514f6ef2cf88"
+    },
+    {
+      "seed": 1010,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "dc63025b6fad86dd0fbf3ffbaf3510331a424579cc5a0dd40b08be0284cd0732",
+        "dk": "dc63025b6fad86dd0fbf3ffbaf3510331a424579cc5a0dd40b08be0284cd0732",
+        "temp": "dc63025b6fad86dd0fbf3ffbaf3510331a424579cc5a0dd40b08be0284cd0732"
+      },
+      "epoch_orders_sha256": {
+        "0": "eb2591cea1f1996b6da03f0c838d0959a1f808e7135d4f79a71c499b66b067cf",
+        "1": "c6d20331d16a4bb2913c9b92cd657bfc1e3bdf9b82df29d439764ad311f1c87f"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "b3d3888874e5225c351b231f21af50048804ffe82db85392f2cd3bd624e2e48a"
+    },
+    {
+      "seed": 1011,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "80158e557ded61659530b4414a99da668480f9ef30cf7a2554921df7d84cd19c",
+        "dk": "80158e557ded61659530b4414a99da668480f9ef30cf7a2554921df7d84cd19c",
+        "temp": "80158e557ded61659530b4414a99da668480f9ef30cf7a2554921df7d84cd19c"
+      },
+      "epoch_orders_sha256": {
+        "0": "3822d8a419e1082d240e77f70ad90ec5452072be3f02b955f917dd66d8cb6d0b",
+        "1": "caf546c4b6d7b14f36b0fe3a6cc36f36fea2a15f9cad80ef74e4b1210e2cbd08"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "48d27e755f4637338eec80330a4181ad139f13f27f11eeef261150c8c72fbf84"
+    },
+    {
+      "seed": 1012,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "dd41940b83c667ea0178f90d44304fc13ab36b0d1e5f272d7acb479e3dfc124c",
+        "dk": "dd41940b83c667ea0178f90d44304fc13ab36b0d1e5f272d7acb479e3dfc124c",
+        "temp": "dd41940b83c667ea0178f90d44304fc13ab36b0d1e5f272d7acb479e3dfc124c"
+      },
+      "epoch_orders_sha256": {
+        "0": "9772041ddb6d7cf1b83be60366c6d642df4db19959c6c25cccfcc876543497bb",
+        "1": "cf9ae1d0852a293c3dd77d128896b6402bf8bd91c94b999a4b8ea8f61b849701"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "35d68ca1b79564d5c3f6421dc7e0e4b11a25cebfac715f720d3da0bd8646b75a"
+    },
+    {
+      "seed": 1013,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "a8c2be6892ca792f649d4250f4844b723a345d3478994f7eb998d2c14e86d19b",
+        "dk": "a8c2be6892ca792f649d4250f4844b723a345d3478994f7eb998d2c14e86d19b",
+        "temp": "a8c2be6892ca792f649d4250f4844b723a345d3478994f7eb998d2c14e86d19b"
+      },
+      "epoch_orders_sha256": {
+        "0": "a73509bbbd30c1164bdc2e0e46b313f8bca2db1eb14628850ad111152d9c9e66",
+        "1": "b5efe67935b95af289d19c3f22195fac660057d5ce509addbd6a134ec961cc03"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "a1026c34d5dea605a30a8d33ebff1002260dcf6f3f6c8d7d0ada97d8e88adc3a"
+    },
+    {
+      "seed": 1014,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "188fe8a125bf0803cb6888899011f3f1eec257e01222d5221b630ded5a376fd8",
+        "dk": "188fe8a125bf0803cb6888899011f3f1eec257e01222d5221b630ded5a376fd8",
+        "temp": "188fe8a125bf0803cb6888899011f3f1eec257e01222d5221b630ded5a376fd8"
+      },
+      "epoch_orders_sha256": {
+        "0": "6b6b9d508eb6b3f99efe16797d0813e33cfa1194c2cfc389099eacbacb26820b",
+        "1": "d25ce1684ee8229183404b72a50338b34790f53140fc7204f76dcc779c4ace81"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "be5cc1356ee2710e2a056f7eaced8c63e198e7efe7e3b072cfdf356e51d90d7f"
+    },
+    {
+      "seed": 1015,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "6401d44867c3d7f35e5327527b1affafc4cac7bf6b4b44621bc662ccac275725",
+        "dk": "6401d44867c3d7f35e5327527b1affafc4cac7bf6b4b44621bc662ccac275725",
+        "temp": "6401d44867c3d7f35e5327527b1affafc4cac7bf6b4b44621bc662ccac275725"
+      },
+      "epoch_orders_sha256": {
+        "0": "a83171e689e0e69f8a32b4f4eba9c6a21672aa94db43f74f0f94895a1d119506",
+        "1": "e55a2c9e2a3ad461b9475b980fb398147e583591e65ff9dd1ed61158b25d5bc4"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "c0ce17c997a437a77e050cd3a0381ddc7fb9c9c2d174539e223344aa73d3d807"
+    },
+    {
+      "seed": 1016,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "7c25994231649c3de661ec579c157fb58072372488272262a203779d2553eb9b",
+        "dk": "7c25994231649c3de661ec579c157fb58072372488272262a203779d2553eb9b",
+        "temp": "7c25994231649c3de661ec579c157fb58072372488272262a203779d2553eb9b"
+      },
+      "epoch_orders_sha256": {
+        "0": "7d4cba15d50f4f68071945cda711ba3efdab169aacf4237f5bccbef56032fb8b",
+        "1": "e8f2800f7cea6940cf84629e159abd99929a47fdb3030905ae8ec3dc1728b208"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "bcba008dbb3c8f4b12f8140ebdc3d4b0c3fd175d69c18f0cc8427c9eb6f6d328"
+    },
+    {
+      "seed": 1017,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "b7e669286458cf903457311b5d31d761074e14e1bde58462cee392c8b4862fa3",
+        "dk": "b7e669286458cf903457311b5d31d761074e14e1bde58462cee392c8b4862fa3",
+        "temp": "b7e669286458cf903457311b5d31d761074e14e1bde58462cee392c8b4862fa3"
+      },
+      "epoch_orders_sha256": {
+        "0": "199c4870386ae9a563c3e2b2699fa3c30181a2441e338770a0f20a43b5f90026",
+        "1": "e1ee49d85cb03dd5ad28bf1ca6243aa35a88b471e5450b46954643dc500efa8f"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "1b9127b6525bc019cd039a3b9f4861eab2b39f4c59e9733e886986507dddeb4f"
+    },
+    {
+      "seed": 1018,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "893f2d50c3fba893ad25696446c6ca2e4e9470710eceda61fc8d60d82bbab650",
+        "dk": "893f2d50c3fba893ad25696446c6ca2e4e9470710eceda61fc8d60d82bbab650",
+        "temp": "893f2d50c3fba893ad25696446c6ca2e4e9470710eceda61fc8d60d82bbab650"
+      },
+      "epoch_orders_sha256": {
+        "0": "73cd1081f2c5f4eb4a8425978786911ab3e1b285dc587ef0c1d6be62bf94ae8a",
+        "1": "ec1ae25e5e171f20316260b239641a8fee4b4eb6fb273e8a4b7b446fa08ca6fe"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "98f8e9948bea13a95951e25b6ec8cacf81b85a664f2688a1db77d8f53492f9ff"
+    },
+    {
+      "seed": 1019,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "d06b3a4c68c138e880b52921a10bae0b42fecf931319f24ebafea5f592836ac5",
+        "dk": "d06b3a4c68c138e880b52921a10bae0b42fecf931319f24ebafea5f592836ac5",
+        "temp": "d06b3a4c68c138e880b52921a10bae0b42fecf931319f24ebafea5f592836ac5"
+      },
+      "epoch_orders_sha256": {
+        "0": "3514ac5b0a3bd575c3ff6ad3317491760e60fd66ae0095903edc3bcc680d2cae",
+        "1": "48f2836e653f5c217a8dc551290919af6944b71dbb8d4d8fc964cb57ca3c9d1e"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "023be65e543dc5958f48181408748592e9ff303dd27671a4ad96ba892975a294"
+    },
+    {
+      "seed": 1020,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "2b4a1ffd2021e706d3415ae71304687cf4a80943faab28685fa04686be73a2f7",
+        "dk": "2b4a1ffd2021e706d3415ae71304687cf4a80943faab28685fa04686be73a2f7",
+        "temp": "2b4a1ffd2021e706d3415ae71304687cf4a80943faab28685fa04686be73a2f7"
+      },
+      "epoch_orders_sha256": {
+        "0": "8af243b0e35eb6e96771a3c6cd5dfce8b5af40b0a38cb617e0b42f125442051c",
+        "1": "2db89b050f51890a3f94c09e41323c78655a40b0515c879aca566979c7f231c3"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "046415f57cad7ef19fb0314c8e1158ab3d6a278243e2bd27e0dcf28c898c7e12"
+    },
+    {
+      "seed": 1021,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "504e2ac35417ce0fb4a63cd0824cf9f69530a19c6aa76fbd6a34f61231261ed2",
+        "dk": "504e2ac35417ce0fb4a63cd0824cf9f69530a19c6aa76fbd6a34f61231261ed2",
+        "temp": "504e2ac35417ce0fb4a63cd0824cf9f69530a19c6aa76fbd6a34f61231261ed2"
+      },
+      "epoch_orders_sha256": {
+        "0": "eb560ebb6669c7f3040db05f30234116b23d681989eeb5100d29ef9e17b41a7a",
+        "1": "6e4c8ba9b4c087a4ddad2e02ccca9ff3612845a3b0430a494e53e0c1fca23c66"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "1e76969fff19ee08d7611e3a146b52b2b59e564912af319baa23681500e543ea"
+    },
+    {
+      "seed": 1022,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "da9e6b85547f0e71b21ec776b0e5ee3f40cfa81b57f0cc2529f738d8b3abe3ed",
+        "dk": "da9e6b85547f0e71b21ec776b0e5ee3f40cfa81b57f0cc2529f738d8b3abe3ed",
+        "temp": "da9e6b85547f0e71b21ec776b0e5ee3f40cfa81b57f0cc2529f738d8b3abe3ed"
+      },
+      "epoch_orders_sha256": {
+        "0": "8a2a0267b9f0f1e2b598b54cd853dd60430742e96643e978dc73da3a6b53c7bb",
+        "1": "7acecbbe99547d90bfadbe3ebee42580a0e3185a4b1d3ed38d44a8d5a8394500"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "186941ec7fd9f72ae12ac02390a1b95c163392df83bbaa43e6e02166eb1cb037"
+    },
+    {
+      "seed": 1023,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "9b4c7d94704c75953e3907832a10e7533df76203d9a5235aca5243eea17a1d49",
+        "dk": "9b4c7d94704c75953e3907832a10e7533df76203d9a5235aca5243eea17a1d49",
+        "temp": "9b4c7d94704c75953e3907832a10e7533df76203d9a5235aca5243eea17a1d49"
+      },
+      "epoch_orders_sha256": {
+        "0": "cc8759d52069d35c489c86e98b9f262731d4d83dc9c27ec4004148629a36b7a1",
+        "1": "e0299d6197e21e32ab021ec89b097fed3a348574a2a5ba1d976c93b69cebd219"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "4a1b9bfbb91e040975f99ab2335423cd0454bc359e452f02773dc3baab93395c"
+    },
+    {
+      "seed": 1024,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "3a6985ac22c527047a631dacfbec19d8454e0e97494b73a19a4ae88403b6305c",
+        "dk": "3a6985ac22c527047a631dacfbec19d8454e0e97494b73a19a4ae88403b6305c",
+        "temp": "3a6985ac22c527047a631dacfbec19d8454e0e97494b73a19a4ae88403b6305c"
+      },
+      "epoch_orders_sha256": {
+        "0": "8df547ecccb3306a888610f9cd95d7c78a38df8c686c1b9a32bf734aee48ba45",
+        "1": "857e60ad8f0cd58c97320819d6274557a7f71f89c18a3d2888e866bd0bdc2d9f"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "46276ec59e9065898bd35cce6068bfb6ba7085ca81d3cec5f970cc0ebe969f3a"
+    },
+    {
+      "seed": 1025,
+      "raw_sha256": {
+        "agnews_train.csv": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e",
+        "agnews_test.csv": "521465c2428ed7f02f8d6db6ffdd4b5447c1c701962353eb2c40d548c3c85699"
+      },
+      "processed_sha256": "58566a20f17fc5054e72c46270f5bb237e52bbdba76cdde0afbb7daa7870ad75",
+      "initial_state_sha256": {
+        "standard": "15f63bf8c84b5bac03dc86e5b730f23cb66a98012a885d7269fcd9199c96e409",
+        "dk": "15f63bf8c84b5bac03dc86e5b730f23cb66a98012a885d7269fcd9199c96e409",
+        "temp": "15f63bf8c84b5bac03dc86e5b730f23cb66a98012a885d7269fcd9199c96e409"
+      },
+      "epoch_orders_sha256": {
+        "0": "563efbda5a3a3b2af9b20f2577b3629da42ec2111cedfbd6a2b89d65ebda2535",
+        "1": "95d1fba26096690f8167d51149a093da861b6c5a4d28bb743b56256c78e840f8"
+      },
+      "torch": "2.7.1+cpu",
+      "protocol": "Stage-1-scale fresh reconstruction; historical exact code/checkpoints unavailable",
+      "results_sha256": "66dda59de6e5ddaa60545d619cce34d6f2fb70e3cc25d9cee93d6451d2fd5f16"
+    }
+  ],
+  "raw_records": [
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1001,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.8771052631578947,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42215067291259767,
+          "val_acc": 0.8655,
+          "test_acc": 0.868421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3699,
+            "sigma_pooled_valid": 0.3704,
+            "sigma_within_row": 0.2944,
+            "entropy_own": 3.87315,
+            "maxw_own": 0.0243,
+            "kl_std_dk": 0.00092,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0654,
+            "sigma_post_own_wr": 0.052
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3930468330383301,
+          "val_acc": 0.879,
+          "test_acc": 0.8771052631578947,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3958,
+            "sigma_pooled_valid": 0.3931,
+            "sigma_within_row": 0.3021,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.02435,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.07,
+            "sigma_post_own_wr": 0.0534
+          }
+        }
+      ],
+      "wall_s": 172.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1001,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.8772368421052632,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4221153450012207,
+          "val_acc": 0.8645,
+          "test_acc": 0.8675,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3664,
+            "sigma_pooled_valid": 0.3671,
+            "sigma_within_row": 0.2935,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00092,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0115,
+            "sigma_post_own_wr": 0.0092
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3930127296447754,
+          "val_acc": 0.879,
+          "test_acc": 0.8772368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3933,
+            "sigma_pooled_valid": 0.391,
+            "sigma_within_row": 0.3022,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00098,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0123,
+            "sigma_post_own_wr": 0.0094
+          }
+        }
+      ],
+      "wall_s": 178.0
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1001,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.878,
+      "test_acc": 0.8772368421052632,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42206271362304687,
+          "val_acc": 0.8645,
+          "test_acc": 0.8681578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3678,
+            "sigma_pooled_valid": 0.3684,
+            "sigma_within_row": 0.294,
+            "entropy_own": 3.8742,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00092,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0325,
+            "sigma_post_own_wr": 0.026
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3930307846069336,
+          "val_acc": 0.878,
+          "test_acc": 0.8772368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3944,
+            "sigma_pooled_valid": 0.392,
+            "sigma_within_row": 0.3022,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0349,
+            "sigma_post_own_wr": 0.0267
+          }
+        }
+      ],
+      "wall_s": 179.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1002,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.874,
+      "test_acc": 0.8723684210526316,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.47087921142578126,
+          "val_acc": 0.8425,
+          "test_acc": 0.8463157894736842,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3593,
+            "sigma_pooled_valid": 0.3588,
+            "sigma_within_row": 0.3057,
+            "entropy_own": 3.87305,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0635,
+            "sigma_post_own_wr": 0.054
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39945877838134763,
+          "val_acc": 0.874,
+          "test_acc": 0.8723684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3642,
+            "sigma_pooled_valid": 0.3662,
+            "sigma_within_row": 0.3153,
+            "entropy_own": 3.8729,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00108,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0644,
+            "sigma_post_own_wr": 0.0557
+          }
+        }
+      ],
+      "wall_s": 163.0
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1002,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.8727631578947368,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.47312690353393555,
+          "val_acc": 0.842,
+          "test_acc": 0.8461842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3567,
+            "sigma_pooled_valid": 0.3579,
+            "sigma_within_row": 0.307,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0111,
+            "sigma_post_own_wr": 0.0096
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3993257827758789,
+          "val_acc": 0.8735,
+          "test_acc": 0.8727631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3627,
+            "sigma_pooled_valid": 0.3666,
+            "sigma_within_row": 0.3187,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0113,
+            "sigma_post_own_wr": 0.01
+          }
+        }
+      ],
+      "wall_s": 176.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1002,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.874,
+      "test_acc": 0.8727631578947368,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.47229934310913085,
+          "val_acc": 0.842,
+          "test_acc": 0.8459210526315789,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3577,
+            "sigma_pooled_valid": 0.3582,
+            "sigma_within_row": 0.3065,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0316,
+            "sigma_post_own_wr": 0.0271
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39939539337158203,
+          "val_acc": 0.874,
+          "test_acc": 0.8727631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3632,
+            "sigma_pooled_valid": 0.3664,
+            "sigma_within_row": 0.3175,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.0011,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0321,
+            "sigma_post_own_wr": 0.0281
+          }
+        }
+      ],
+      "wall_s": 173.4
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1003,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8765,
+      "test_acc": 0.8782894736842105,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4261981506347656,
+          "val_acc": 0.8725,
+          "test_acc": 0.8626315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3959,
+            "sigma_pooled_valid": 0.3997,
+            "sigma_within_row": 0.3029,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00098,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.07,
+            "sigma_post_own_wr": 0.0535
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.385047420501709,
+          "val_acc": 0.8765,
+          "test_acc": 0.8782894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4191,
+            "sigma_pooled_valid": 0.4236,
+            "sigma_within_row": 0.3053,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00099,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0741,
+            "sigma_post_own_wr": 0.054
+          }
+        }
+      ],
+      "wall_s": 156.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1003,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.876,
+      "test_acc": 0.8775,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4268674964904785,
+          "val_acc": 0.8725,
+          "test_acc": 0.8625,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3871,
+            "sigma_pooled_valid": 0.391,
+            "sigma_within_row": 0.3007,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00096,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0121,
+            "sigma_post_own_wr": 0.0094
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.385588207244873,
+          "val_acc": 0.876,
+          "test_acc": 0.8775,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4075,
+            "sigma_pooled_valid": 0.4124,
+            "sigma_within_row": 0.3033,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00098,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0127,
+            "sigma_post_own_wr": 0.0095
+          }
+        }
+      ],
+      "wall_s": 154.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1003,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.876,
+      "test_acc": 0.8777631578947368,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4265511169433594,
+          "val_acc": 0.8725,
+          "test_acc": 0.8626315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3906,
+            "sigma_pooled_valid": 0.3946,
+            "sigma_within_row": 0.3016,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0345,
+            "sigma_post_own_wr": 0.0267
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3853611488342285,
+          "val_acc": 0.876,
+          "test_acc": 0.8777631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4122,
+            "sigma_pooled_valid": 0.4169,
+            "sigma_within_row": 0.3041,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00098,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0364,
+            "sigma_post_own_wr": 0.0269
+          }
+        }
+      ],
+      "wall_s": 164.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1004,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8760526315789474,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.45900386810302735,
+          "val_acc": 0.8535,
+          "test_acc": 0.849078947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4228,
+            "sigma_pooled_valid": 0.4207,
+            "sigma_within_row": 0.3149,
+            "entropy_own": 3.873,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0747,
+            "sigma_post_own_wr": 0.0557
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3925442581176758,
+          "val_acc": 0.8745,
+          "test_acc": 0.8760526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.43,
+            "sigma_pooled_valid": 0.4304,
+            "sigma_within_row": 0.3207,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00109,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.076,
+            "sigma_post_own_wr": 0.0567
+          }
+        }
+      ],
+      "wall_s": 193.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1004,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8748684210526316,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.46008544921875,
+          "val_acc": 0.852,
+          "test_acc": 0.8498684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4218,
+            "sigma_pooled_valid": 0.4204,
+            "sigma_within_row": 0.3156,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0132,
+            "sigma_post_own_wr": 0.0099
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.393274471282959,
+          "val_acc": 0.8745,
+          "test_acc": 0.8748684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4321,
+            "sigma_pooled_valid": 0.4327,
+            "sigma_within_row": 0.3226,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.0011,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0135,
+            "sigma_post_own_wr": 0.0101
+          }
+        }
+      ],
+      "wall_s": 210.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1004,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8752631578947369,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4595735282897949,
+          "val_acc": 0.8525,
+          "test_acc": 0.8497368421052631,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4224,
+            "sigma_pooled_valid": 0.4207,
+            "sigma_within_row": 0.3155,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0373,
+            "sigma_post_own_wr": 0.0279
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39300503158569333,
+          "val_acc": 0.8745,
+          "test_acc": 0.8752631578947369,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4315,
+            "sigma_pooled_valid": 0.432,
+            "sigma_within_row": 0.322,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00109,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0381,
+            "sigma_post_own_wr": 0.0285
+          }
+        }
+      ],
+      "wall_s": 195.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1005,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.8753947368421052,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42689577865600586,
+          "val_acc": 0.8635,
+          "test_acc": 0.8646052631578948,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.438,
+            "sigma_pooled_valid": 0.4418,
+            "sigma_within_row": 0.3323,
+            "entropy_own": 3.8728,
+            "maxw_own": 0.0246,
+            "kl_std_dk": 0.00117,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0774,
+            "sigma_post_own_wr": 0.0587
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39978399658203123,
+          "val_acc": 0.8735,
+          "test_acc": 0.8753947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4597,
+            "sigma_pooled_valid": 0.4701,
+            "sigma_within_row": 0.3407,
+            "entropy_own": 3.8727,
+            "maxw_own": 0.0247,
+            "kl_std_dk": 0.00123,
+            "kl_std_temp": 0.00045,
+            "sigma_post_own": 0.0813,
+            "sigma_post_own_wr": 0.0602
+          }
+        }
+      ],
+      "wall_s": 158.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1005,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8755,
+      "test_acc": 0.8748684210526316,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4261313819885254,
+          "val_acc": 0.865,
+          "test_acc": 0.8653947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4352,
+            "sigma_pooled_valid": 0.4389,
+            "sigma_within_row": 0.3318,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00116,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0136,
+            "sigma_post_own_wr": 0.0104
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39987185668945313,
+          "val_acc": 0.8755,
+          "test_acc": 0.8748684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4593,
+            "sigma_pooled_valid": 0.4697,
+            "sigma_within_row": 0.3418,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00123,
+            "kl_std_temp": 0.00046,
+            "sigma_post_own": 0.0144,
+            "sigma_post_own_wr": 0.0107
+          }
+        }
+      ],
+      "wall_s": 161.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1005,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8755,
+      "test_acc": 0.875,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4262731285095215,
+          "val_acc": 0.865,
+          "test_acc": 0.8655263157894737,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4365,
+            "sigma_pooled_valid": 0.4403,
+            "sigma_within_row": 0.3322,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.0232,
+            "kl_std_dk": 0.00116,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0386,
+            "sigma_post_own_wr": 0.0294
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3998122100830078,
+          "val_acc": 0.8755,
+          "test_acc": 0.875,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4596,
+            "sigma_pooled_valid": 0.47,
+            "sigma_within_row": 0.3416,
+            "entropy_own": 3.87405,
+            "maxw_own": 0.0232,
+            "kl_std_dk": 0.00123,
+            "kl_std_temp": 0.00046,
+            "sigma_post_own": 0.0406,
+            "sigma_post_own_wr": 0.0302
+          }
+        }
+      ],
+      "wall_s": 161.0
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1006,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8785,
+      "test_acc": 0.8748684210526316,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41152498245239255,
+          "val_acc": 0.8675,
+          "test_acc": 0.8623684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4342,
+            "sigma_pooled_valid": 0.4385,
+            "sigma_within_row": 0.3173,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0768,
+            "sigma_post_own_wr": 0.0561
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3920966453552246,
+          "val_acc": 0.8785,
+          "test_acc": 0.8748684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.421,
+            "sigma_pooled_valid": 0.4269,
+            "sigma_within_row": 0.3135,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0744,
+            "sigma_post_own_wr": 0.0554
+          }
+        }
+      ],
+      "wall_s": 234.4
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1006,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8785,
+      "test_acc": 0.8747368421052631,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41134171676635745,
+          "val_acc": 0.8675,
+          "test_acc": 0.8631578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4204,
+            "sigma_pooled_valid": 0.424,
+            "sigma_within_row": 0.3127,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0131,
+            "sigma_post_own_wr": 0.0098
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39290232467651365,
+          "val_acc": 0.8785,
+          "test_acc": 0.8747368421052631,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4092,
+            "sigma_pooled_valid": 0.4149,
+            "sigma_within_row": 0.3105,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0128,
+            "sigma_post_own_wr": 0.0097
+          }
+        }
+      ],
+      "wall_s": 236.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1006,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.878,
+      "test_acc": 0.8752631578947369,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4114430732727051,
+          "val_acc": 0.868,
+          "test_acc": 0.8627631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4257,
+            "sigma_pooled_valid": 0.4295,
+            "sigma_within_row": 0.3144,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0376,
+            "sigma_post_own_wr": 0.0278
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3925911521911621,
+          "val_acc": 0.878,
+          "test_acc": 0.8752631578947369,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4137,
+            "sigma_pooled_valid": 0.4195,
+            "sigma_within_row": 0.3116,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0366,
+            "sigma_post_own_wr": 0.0275
+          }
+        }
+      ],
+      "wall_s": 235.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1007,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.878,
+      "test_acc": 0.8736842105263158,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4315272750854492,
+          "val_acc": 0.858,
+          "test_acc": 0.8575,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3585,
+            "sigma_pooled_valid": 0.3824,
+            "sigma_within_row": 0.3082,
+            "entropy_own": 3.87305,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0634,
+            "sigma_post_own_wr": 0.0545
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38507943725585936,
+          "val_acc": 0.878,
+          "test_acc": 0.8736842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3626,
+            "sigma_pooled_valid": 0.387,
+            "sigma_within_row": 0.3083,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0641,
+            "sigma_post_own_wr": 0.0545
+          }
+        }
+      ],
+      "wall_s": 200.4
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1007,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8785,
+      "test_acc": 0.8735526315789474,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.43227257537841796,
+          "val_acc": 0.8585,
+          "test_acc": 0.8577631578947369,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3574,
+            "sigma_pooled_valid": 0.3812,
+            "sigma_within_row": 0.3092,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0112,
+            "sigma_post_own_wr": 0.0097
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38560941314697267,
+          "val_acc": 0.8785,
+          "test_acc": 0.8735526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3612,
+            "sigma_pooled_valid": 0.3856,
+            "sigma_within_row": 0.3097,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0113,
+            "sigma_post_own_wr": 0.0097
+          }
+        }
+      ],
+      "wall_s": 215.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1007,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8775,
+      "test_acc": 0.8732894736842105,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4320497589111328,
+          "val_acc": 0.859,
+          "test_acc": 0.8578947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3579,
+            "sigma_pooled_valid": 0.3818,
+            "sigma_within_row": 0.3088,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0316,
+            "sigma_post_own_wr": 0.0273
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3854084701538086,
+          "val_acc": 0.8775,
+          "test_acc": 0.8732894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3618,
+            "sigma_pooled_valid": 0.3862,
+            "sigma_within_row": 0.3092,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.032,
+            "sigma_post_own_wr": 0.0273
+          }
+        }
+      ],
+      "wall_s": 209.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1008,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8815,
+      "test_acc": 0.8744736842105263,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.39155098724365234,
+          "val_acc": 0.8775,
+          "test_acc": 0.8680263157894736,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3904,
+            "sigma_pooled_valid": 0.3905,
+            "sigma_within_row": 0.315,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.069,
+            "sigma_post_own_wr": 0.0557
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3762401313781738,
+          "val_acc": 0.8815,
+          "test_acc": 0.8744736842105263,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3995,
+            "sigma_pooled_valid": 0.4107,
+            "sigma_within_row": 0.3309,
+            "entropy_own": 3.87285,
+            "maxw_own": 0.0246,
+            "kl_std_dk": 0.00115,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0706,
+            "sigma_post_own_wr": 0.0585
+          }
+        }
+      ],
+      "wall_s": 161.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1008,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.881,
+      "test_acc": 0.8746052631578948,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.391420955657959,
+          "val_acc": 0.878,
+          "test_acc": 0.8676315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3935,
+            "sigma_pooled_valid": 0.3936,
+            "sigma_within_row": 0.3169,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0123,
+            "sigma_post_own_wr": 0.0099
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.37625736999511716,
+          "val_acc": 0.881,
+          "test_acc": 0.8746052631578948,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4053,
+            "sigma_pooled_valid": 0.4179,
+            "sigma_within_row": 0.3347,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00118,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0127,
+            "sigma_post_own_wr": 0.0105
+          }
+        }
+      ],
+      "wall_s": 153.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1008,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.881,
+      "test_acc": 0.8743421052631579,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.39149678802490234,
+          "val_acc": 0.8775,
+          "test_acc": 0.8676315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3923,
+            "sigma_pooled_valid": 0.3924,
+            "sigma_within_row": 0.3162,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0347,
+            "sigma_post_own_wr": 0.0279
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.37621952056884767,
+          "val_acc": 0.881,
+          "test_acc": 0.8743421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4031,
+            "sigma_pooled_valid": 0.4152,
+            "sigma_within_row": 0.3333,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.0232,
+            "kl_std_dk": 0.00118,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0356,
+            "sigma_post_own_wr": 0.0295
+          }
+        }
+      ],
+      "wall_s": 165.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1009,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.876,
+      "test_acc": 0.8769736842105263,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4194242134094238,
+          "val_acc": 0.8685,
+          "test_acc": 0.8685526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3716,
+            "sigma_pooled_valid": 0.3798,
+            "sigma_within_row": 0.294,
+            "entropy_own": 3.87315,
+            "maxw_own": 0.02435,
+            "kl_std_dk": 0.00092,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0657,
+            "sigma_post_own_wr": 0.052
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3868165397644043,
+          "val_acc": 0.876,
+          "test_acc": 0.8769736842105263,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3893,
+            "sigma_pooled_valid": 0.3988,
+            "sigma_within_row": 0.3051,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00099,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0688,
+            "sigma_post_own_wr": 0.0539
+          }
+        }
+      ],
+      "wall_s": 159.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1009,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8755,
+      "test_acc": 0.8763157894736842,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4194883918762207,
+          "val_acc": 0.8695,
+          "test_acc": 0.8681578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3675,
+            "sigma_pooled_valid": 0.3762,
+            "sigma_within_row": 0.2944,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00093,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0115,
+            "sigma_post_own_wr": 0.0092
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38691158676147464,
+          "val_acc": 0.8755,
+          "test_acc": 0.8763157894736842,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3871,
+            "sigma_pooled_valid": 0.3976,
+            "sigma_within_row": 0.3062,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0121,
+            "sigma_post_own_wr": 0.0096
+          }
+        }
+      ],
+      "wall_s": 150.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1009,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.876,
+      "test_acc": 0.8763157894736842,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4194418296813965,
+          "val_acc": 0.869,
+          "test_acc": 0.8681578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3692,
+            "sigma_pooled_valid": 0.3778,
+            "sigma_within_row": 0.2943,
+            "entropy_own": 3.8742,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00093,
+            "kl_std_temp": 0.00034,
+            "sigma_post_own": 0.0326,
+            "sigma_post_own_wr": 0.026
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3868252067565918,
+          "val_acc": 0.876,
+          "test_acc": 0.8763157894736842,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3882,
+            "sigma_pooled_valid": 0.3982,
+            "sigma_within_row": 0.3058,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0343,
+            "sigma_post_own_wr": 0.027
+          }
+        }
+      ],
+      "wall_s": 140.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1010,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8825,
+      "test_acc": 0.8777631578947368,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4320471115112305,
+          "val_acc": 0.853,
+          "test_acc": 0.8510526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3603,
+            "sigma_pooled_valid": 0.3623,
+            "sigma_within_row": 0.2979,
+            "entropy_own": 3.87315,
+            "maxw_own": 0.0243,
+            "kl_std_dk": 0.00095,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0637,
+            "sigma_post_own_wr": 0.0527
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3789457168579102,
+          "val_acc": 0.8825,
+          "test_acc": 0.8777631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3758,
+            "sigma_pooled_valid": 0.377,
+            "sigma_within_row": 0.3067,
+            "entropy_own": 3.87305,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0664,
+            "sigma_post_own_wr": 0.0542
+          }
+        }
+      ],
+      "wall_s": 244.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1010,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8825,
+      "test_acc": 0.8780263157894737,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.432702953338623,
+          "val_acc": 0.8505,
+          "test_acc": 0.8506578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3577,
+            "sigma_pooled_valid": 0.3597,
+            "sigma_within_row": 0.2982,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00095,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0112,
+            "sigma_post_own_wr": 0.0093
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3800109596252441,
+          "val_acc": 0.8825,
+          "test_acc": 0.8780263157894737,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3731,
+            "sigma_pooled_valid": 0.375,
+            "sigma_within_row": 0.3078,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0117,
+            "sigma_post_own_wr": 0.0096
+          }
+        }
+      ],
+      "wall_s": 239.2
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1010,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8815,
+      "test_acc": 0.8775,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.432321346282959,
+          "val_acc": 0.852,
+          "test_acc": 0.8507894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3587,
+            "sigma_pooled_valid": 0.3608,
+            "sigma_within_row": 0.2982,
+            "entropy_own": 3.8742,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00096,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0317,
+            "sigma_post_own_wr": 0.0264
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.37960459899902343,
+          "val_acc": 0.8815,
+          "test_acc": 0.8775,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3742,
+            "sigma_pooled_valid": 0.3758,
+            "sigma_within_row": 0.3075,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0331,
+            "sigma_post_own_wr": 0.0272
+          }
+        }
+      ],
+      "wall_s": 239.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1011,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.8864473684210527,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.3966871757507324,
+          "val_acc": 0.874,
+          "test_acc": 0.8740789473684211,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4317,
+            "sigma_pooled_valid": 0.4325,
+            "sigma_within_row": 0.3146,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0763,
+            "sigma_post_own_wr": 0.0556
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38693128204345706,
+          "val_acc": 0.8735,
+          "test_acc": 0.8864473684210527,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4506,
+            "sigma_pooled_valid": 0.4499,
+            "sigma_within_row": 0.324,
+            "entropy_own": 3.8729,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.0011,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0797,
+            "sigma_post_own_wr": 0.0573
+          }
+        }
+      ],
+      "wall_s": 218.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1011,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.8863157894736842,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.39691251373291014,
+          "val_acc": 0.874,
+          "test_acc": 0.8743421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4264,
+            "sigma_pooled_valid": 0.4269,
+            "sigma_within_row": 0.3135,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0133,
+            "sigma_post_own_wr": 0.0098
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38707082748413085,
+          "val_acc": 0.8735,
+          "test_acc": 0.8863157894736842,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4466,
+            "sigma_pooled_valid": 0.4453,
+            "sigma_within_row": 0.3245,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.014,
+            "sigma_post_own_wr": 0.0101
+          }
+        }
+      ],
+      "wall_s": 219.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1011,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.886578947368421,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.39681817626953125,
+          "val_acc": 0.874,
+          "test_acc": 0.8746052631578948,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.429,
+            "sigma_pooled_valid": 0.4294,
+            "sigma_within_row": 0.3141,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0379,
+            "sigma_post_own_wr": 0.0278
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3870108299255371,
+          "val_acc": 0.8735,
+          "test_acc": 0.886578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4486,
+            "sigma_pooled_valid": 0.4475,
+            "sigma_within_row": 0.3245,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.0397,
+            "sigma_post_own_wr": 0.0287
+          }
+        }
+      ],
+      "wall_s": 216.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1012,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.872,
+      "test_acc": 0.8792105263157894,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4306684112548828,
+          "val_acc": 0.8535,
+          "test_acc": 0.8560526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4288,
+            "sigma_pooled_valid": 0.4386,
+            "sigma_within_row": 0.3125,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0758,
+            "sigma_post_own_wr": 0.0552
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3970384521484375,
+          "val_acc": 0.872,
+          "test_acc": 0.8792105263157894,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.5166,
+            "sigma_pooled_valid": 0.5298,
+            "sigma_within_row": 0.3268,
+            "entropy_own": 3.87285,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00113,
+            "kl_std_temp": 0.00042,
+            "sigma_post_own": 0.0913,
+            "sigma_post_own_wr": 0.0578
+          }
+        }
+      ],
+      "wall_s": 165.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1012,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.872,
+      "test_acc": 0.8785526315789474,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4309951934814453,
+          "val_acc": 0.854,
+          "test_acc": 0.8557894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4224,
+            "sigma_pooled_valid": 0.4314,
+            "sigma_within_row": 0.3107,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0132,
+            "sigma_post_own_wr": 0.0097
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3977340965270996,
+          "val_acc": 0.872,
+          "test_acc": 0.8785526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.5092,
+            "sigma_pooled_valid": 0.5211,
+            "sigma_within_row": 0.3255,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00112,
+            "kl_std_temp": 0.00042,
+            "sigma_post_own": 0.0159,
+            "sigma_post_own_wr": 0.0102
+          }
+        }
+      ],
+      "wall_s": 164.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1012,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.872,
+      "test_acc": 0.8786842105263157,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.43078887939453125,
+          "val_acc": 0.8535,
+          "test_acc": 0.8560526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4251,
+            "sigma_pooled_valid": 0.4345,
+            "sigma_within_row": 0.3115,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0376,
+            "sigma_post_own_wr": 0.0275
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3974940376281738,
+          "val_acc": 0.872,
+          "test_acc": 0.8786842105263157,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.5123,
+            "sigma_pooled_valid": 0.5248,
+            "sigma_within_row": 0.3261,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00112,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.0453,
+            "sigma_post_own_wr": 0.0288
+          }
+        }
+      ],
+      "wall_s": 164.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1013,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.875,
+      "test_acc": 0.8761842105263158,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.44571141815185544,
+          "val_acc": 0.8555,
+          "test_acc": 0.8601315789473685,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3876,
+            "sigma_pooled_valid": 0.406,
+            "sigma_within_row": 0.315,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0685,
+            "sigma_post_own_wr": 0.0557
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4102889060974121,
+          "val_acc": 0.875,
+          "test_acc": 0.8761842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3972,
+            "sigma_pooled_valid": 0.4189,
+            "sigma_within_row": 0.3236,
+            "entropy_own": 3.8729,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.0702,
+            "sigma_post_own_wr": 0.0572
+          }
+        }
+      ],
+      "wall_s": 200.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1013,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8755,
+      "test_acc": 0.8761842105263158,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.44539038467407227,
+          "val_acc": 0.855,
+          "test_acc": 0.8603947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3847,
+            "sigma_pooled_valid": 0.4035,
+            "sigma_within_row": 0.315,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.012,
+            "sigma_post_own_wr": 0.0098
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.41065359115600586,
+          "val_acc": 0.8755,
+          "test_acc": 0.8761842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.395,
+            "sigma_pooled_valid": 0.417,
+            "sigma_within_row": 0.3231,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0123,
+            "sigma_post_own_wr": 0.0101
+          }
+        }
+      ],
+      "wall_s": 192.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1013,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8755,
+      "test_acc": 0.8763157894736842,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.44547734451293947,
+          "val_acc": 0.855,
+          "test_acc": 0.8603947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3859,
+            "sigma_pooled_valid": 0.4046,
+            "sigma_within_row": 0.3151,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0341,
+            "sigma_post_own_wr": 0.0279
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.41047225952148436,
+          "val_acc": 0.8755,
+          "test_acc": 0.8763157894736842,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3959,
+            "sigma_pooled_valid": 0.4178,
+            "sigma_within_row": 0.3234,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.035,
+            "sigma_post_own_wr": 0.0286
+          }
+        }
+      ],
+      "wall_s": 205.4
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1014,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.881,
+      "test_acc": 0.8743421052631579,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4202241973876953,
+          "val_acc": 0.872,
+          "test_acc": 0.8607894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4212,
+            "sigma_pooled_valid": 0.4312,
+            "sigma_within_row": 0.3176,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0745,
+            "sigma_post_own_wr": 0.0561
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3847924156188965,
+          "val_acc": 0.881,
+          "test_acc": 0.8743421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4723,
+            "sigma_pooled_valid": 0.4817,
+            "sigma_within_row": 0.3329,
+            "entropy_own": 3.8728,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00116,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0835,
+            "sigma_post_own_wr": 0.0588
+          }
+        }
+      ],
+      "wall_s": 210.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1014,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.881,
+      "test_acc": 0.8747368421052631,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4209811820983887,
+          "val_acc": 0.8715,
+          "test_acc": 0.8606578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4122,
+            "sigma_pooled_valid": 0.4212,
+            "sigma_within_row": 0.3142,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0129,
+            "sigma_post_own_wr": 0.0098
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38508078384399413,
+          "val_acc": 0.881,
+          "test_acc": 0.8747368421052631,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4638,
+            "sigma_pooled_valid": 0.4718,
+            "sigma_within_row": 0.3301,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00114,
+            "kl_std_temp": 0.00042,
+            "sigma_post_own": 0.0145,
+            "sigma_post_own_wr": 0.0103
+          }
+        }
+      ],
+      "wall_s": 210.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1014,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.881,
+      "test_acc": 0.8746052631578948,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4208436508178711,
+          "val_acc": 0.8715,
+          "test_acc": 0.8603947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4157,
+            "sigma_pooled_valid": 0.425,
+            "sigma_within_row": 0.3155,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0367,
+            "sigma_post_own_wr": 0.0279
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3849753532409668,
+          "val_acc": 0.881,
+          "test_acc": 0.8746052631578948,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4672,
+            "sigma_pooled_valid": 0.4756,
+            "sigma_within_row": 0.3311,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00115,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0413,
+            "sigma_post_own_wr": 0.0293
+          }
+        }
+      ],
+      "wall_s": 210.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1015,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.8753947368421052,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41308262634277343,
+          "val_acc": 0.8575,
+          "test_acc": 0.8621052631578947,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4231,
+            "sigma_pooled_valid": 0.456,
+            "sigma_within_row": 0.3321,
+            "entropy_own": 3.8728,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00115,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0748,
+            "sigma_post_own_wr": 0.0587
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38835903549194334,
+          "val_acc": 0.879,
+          "test_acc": 0.8753947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4252,
+            "sigma_pooled_valid": 0.4564,
+            "sigma_within_row": 0.3331,
+            "entropy_own": 3.8728,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00117,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0752,
+            "sigma_post_own_wr": 0.0589
+          }
+        }
+      ],
+      "wall_s": 207.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1015,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.8752631578947369,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41336098861694337,
+          "val_acc": 0.857,
+          "test_acc": 0.8625,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.418,
+            "sigma_pooled_valid": 0.4496,
+            "sigma_within_row": 0.3296,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00114,
+            "kl_std_temp": 0.00042,
+            "sigma_post_own": 0.0131,
+            "sigma_post_own_wr": 0.0103
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.38843293380737304,
+          "val_acc": 0.879,
+          "test_acc": 0.8752631578947369,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4258,
+            "sigma_pooled_valid": 0.4561,
+            "sigma_within_row": 0.3337,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00117,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0133,
+            "sigma_post_own_wr": 0.0104
+          }
+        }
+      ],
+      "wall_s": 206.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1015,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.875,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4130394401550293,
+          "val_acc": 0.857,
+          "test_acc": 0.8623684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.42,
+            "sigma_pooled_valid": 0.4522,
+            "sigma_within_row": 0.3306,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00115,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0371,
+            "sigma_post_own_wr": 0.0292
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3883598976135254,
+          "val_acc": 0.879,
+          "test_acc": 0.875,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4258,
+            "sigma_pooled_valid": 0.4565,
+            "sigma_within_row": 0.3335,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00117,
+            "kl_std_temp": 0.00043,
+            "sigma_post_own": 0.0376,
+            "sigma_post_own_wr": 0.0295
+          }
+        }
+      ],
+      "wall_s": 204.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1016,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.87,
+      "test_acc": 0.8797368421052632,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4292514457702637,
+          "val_acc": 0.8595,
+          "test_acc": 0.8621052631578947,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3899,
+            "sigma_pooled_valid": 0.3856,
+            "sigma_within_row": 0.3162,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0689,
+            "sigma_post_own_wr": 0.0559
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3957211608886719,
+          "val_acc": 0.87,
+          "test_acc": 0.8797368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3983,
+            "sigma_pooled_valid": 0.3977,
+            "sigma_within_row": 0.3157,
+            "entropy_own": 3.873,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0704,
+            "sigma_post_own_wr": 0.0558
+          }
+        }
+      ],
+      "wall_s": 161.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1016,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8695,
+      "test_acc": 0.8790789473684211,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4296403388977051,
+          "val_acc": 0.86,
+          "test_acc": 0.8622368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3835,
+            "sigma_pooled_valid": 0.3811,
+            "sigma_within_row": 0.3158,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00105,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.012,
+            "sigma_post_own_wr": 0.0099
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39598656463623044,
+          "val_acc": 0.8695,
+          "test_acc": 0.8790789473684211,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3939,
+            "sigma_pooled_valid": 0.395,
+            "sigma_within_row": 0.3167,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0123,
+            "sigma_post_own_wr": 0.0099
+          }
+        }
+      ],
+      "wall_s": 161.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1016,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8695,
+      "test_acc": 0.8793421052631579,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4295958061218262,
+          "val_acc": 0.8595,
+          "test_acc": 0.8622368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3861,
+            "sigma_pooled_valid": 0.383,
+            "sigma_within_row": 0.3161,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0341,
+            "sigma_post_own_wr": 0.0279
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3958620834350586,
+          "val_acc": 0.8695,
+          "test_acc": 0.8793421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3957,
+            "sigma_pooled_valid": 0.3961,
+            "sigma_within_row": 0.3164,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.035,
+            "sigma_post_own_wr": 0.028
+          }
+        }
+      ],
+      "wall_s": 167.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1017,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8695,
+      "test_acc": 0.8740789473684211,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4144902267456055,
+          "val_acc": 0.865,
+          "test_acc": 0.8660526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4134,
+            "sigma_pooled_valid": 0.4202,
+            "sigma_within_row": 0.3128,
+            "entropy_own": 3.873,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0731,
+            "sigma_post_own_wr": 0.0553
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4025013771057129,
+          "val_acc": 0.8695,
+          "test_acc": 0.8740789473684211,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4445,
+            "sigma_pooled_valid": 0.4442,
+            "sigma_within_row": 0.3237,
+            "entropy_own": 3.8729,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00111,
+            "kl_std_temp": 0.00041,
+            "sigma_post_own": 0.0786,
+            "sigma_post_own_wr": 0.0572
+          }
+        }
+      ],
+      "wall_s": 209.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1017,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.87,
+      "test_acc": 0.8743421052631579,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41488859939575196,
+          "val_acc": 0.8655,
+          "test_acc": 0.8655263157894737,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4059,
+            "sigma_pooled_valid": 0.4125,
+            "sigma_within_row": 0.3104,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0127,
+            "sigma_post_own_wr": 0.0097
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4026881103515625,
+          "val_acc": 0.87,
+          "test_acc": 0.8743421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4309,
+            "sigma_pooled_valid": 0.432,
+            "sigma_within_row": 0.3203,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00109,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0135,
+            "sigma_post_own_wr": 0.01
+          }
+        }
+      ],
+      "wall_s": 206.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1017,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8695,
+      "test_acc": 0.8739473684210526,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41469472885131836,
+          "val_acc": 0.865,
+          "test_acc": 0.8659210526315789,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4089,
+            "sigma_pooled_valid": 0.4155,
+            "sigma_within_row": 0.3113,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0361,
+            "sigma_post_own_wr": 0.0275
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4025436935424805,
+          "val_acc": 0.8695,
+          "test_acc": 0.8739473684210526,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4363,
+            "sigma_pooled_valid": 0.4367,
+            "sigma_within_row": 0.3216,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00109,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0386,
+            "sigma_post_own_wr": 0.0284
+          }
+        }
+      ],
+      "wall_s": 205.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1018,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.875,
+      "test_acc": 0.8803947368421052,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4020714988708496,
+          "val_acc": 0.8725,
+          "test_acc": 0.8717105263157895,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3605,
+            "sigma_pooled_valid": 0.3742,
+            "sigma_within_row": 0.3039,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.02435,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0637,
+            "sigma_post_own_wr": 0.0537
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39978203201293944,
+          "val_acc": 0.875,
+          "test_acc": 0.8803947368421052,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3742,
+            "sigma_pooled_valid": 0.3922,
+            "sigma_within_row": 0.3134,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00107,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0661,
+            "sigma_post_own_wr": 0.0554
+          }
+        }
+      ],
+      "wall_s": 156.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1018,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8735,
+      "test_acc": 0.8792105263157894,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4031675033569336,
+          "val_acc": 0.871,
+          "test_acc": 0.8711842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3576,
+            "sigma_pooled_valid": 0.3719,
+            "sigma_within_row": 0.3044,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0112,
+            "sigma_post_own_wr": 0.0095
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4008497085571289,
+          "val_acc": 0.8735,
+          "test_acc": 0.8792105263157894,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.372,
+            "sigma_pooled_valid": 0.3908,
+            "sigma_within_row": 0.3145,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00108,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0116,
+            "sigma_post_own_wr": 0.0098
+          }
+        }
+      ],
+      "wall_s": 169.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1018,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8792105263157894,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.40270420837402343,
+          "val_acc": 0.872,
+          "test_acc": 0.8709210526315789,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3588,
+            "sigma_pooled_valid": 0.3729,
+            "sigma_within_row": 0.3043,
+            "entropy_own": 3.8742,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0317,
+            "sigma_post_own_wr": 0.0269
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40039519882202146,
+          "val_acc": 0.8745,
+          "test_acc": 0.8792105263157894,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3728,
+            "sigma_pooled_valid": 0.3912,
+            "sigma_within_row": 0.3141,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00108,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.033,
+            "sigma_post_own_wr": 0.0278
+          }
+        }
+      ],
+      "wall_s": 164.2
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1019,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8685,
+      "test_acc": 0.8773684210526316,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4164566116333008,
+          "val_acc": 0.866,
+          "test_acc": 0.8671052631578947,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3583,
+            "sigma_pooled_valid": 0.3864,
+            "sigma_within_row": 0.3175,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0633,
+            "sigma_post_own_wr": 0.0561
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40420922088623046,
+          "val_acc": 0.8685,
+          "test_acc": 0.8773684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.369,
+            "sigma_pooled_valid": 0.3989,
+            "sigma_within_row": 0.3201,
+            "entropy_own": 3.87295,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00108,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0652,
+            "sigma_post_own_wr": 0.0566
+          }
+        }
+      ],
+      "wall_s": 216.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1019,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8685,
+      "test_acc": 0.8775,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4169127311706543,
+          "val_acc": 0.8655,
+          "test_acc": 0.8667105263157895,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3587,
+            "sigma_pooled_valid": 0.3871,
+            "sigma_within_row": 0.3187,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00107,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0112,
+            "sigma_post_own_wr": 0.01
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4046142921447754,
+          "val_acc": 0.8685,
+          "test_acc": 0.8775,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3711,
+            "sigma_pooled_valid": 0.4021,
+            "sigma_within_row": 0.3228,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.0011,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0116,
+            "sigma_post_own_wr": 0.0101
+          }
+        }
+      ],
+      "wall_s": 233.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1019,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8685,
+      "test_acc": 0.8772368421052632,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41669411087036135,
+          "val_acc": 0.8655,
+          "test_acc": 0.8667105263157895,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3587,
+            "sigma_pooled_valid": 0.387,
+            "sigma_within_row": 0.3183,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00106,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0317,
+            "sigma_post_own_wr": 0.0281
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40452085494995116,
+          "val_acc": 0.8685,
+          "test_acc": 0.8772368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3706,
+            "sigma_pooled_valid": 0.4012,
+            "sigma_within_row": 0.322,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.0011,
+            "kl_std_temp": 0.0004,
+            "sigma_post_own": 0.0328,
+            "sigma_post_own_wr": 0.0285
+          }
+        }
+      ],
+      "wall_s": 242.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1020,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.873,
+      "test_acc": 0.8757894736842106,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4191262969970703,
+          "val_acc": 0.8695,
+          "test_acc": 0.866578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3584,
+            "sigma_pooled_valid": 0.3734,
+            "sigma_within_row": 0.2995,
+            "entropy_own": 3.87315,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00095,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0634,
+            "sigma_post_own_wr": 0.0529
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4058952407836914,
+          "val_acc": 0.873,
+          "test_acc": 0.8757894736842106,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3494,
+            "sigma_pooled_valid": 0.3661,
+            "sigma_within_row": 0.2979,
+            "entropy_own": 3.87315,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00094,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0618,
+            "sigma_post_own_wr": 0.0527
+          }
+        }
+      ],
+      "wall_s": 144.2
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1020,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8725,
+      "test_acc": 0.8756578947368421,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41877334213256834,
+          "val_acc": 0.8695,
+          "test_acc": 0.8676315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3546,
+            "sigma_pooled_valid": 0.3698,
+            "sigma_within_row": 0.2988,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00094,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0111,
+            "sigma_post_own_wr": 0.0093
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40654224395751953,
+          "val_acc": 0.8725,
+          "test_acc": 0.8756578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3463,
+            "sigma_pooled_valid": 0.3635,
+            "sigma_within_row": 0.2983,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00094,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0108,
+            "sigma_post_own_wr": 0.0093
+          }
+        }
+      ],
+      "wall_s": 154.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1020,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.873,
+      "test_acc": 0.8761842105263158,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4189952964782715,
+          "val_acc": 0.87,
+          "test_acc": 0.8677631578947368,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3561,
+            "sigma_pooled_valid": 0.3713,
+            "sigma_within_row": 0.2992,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00094,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0315,
+            "sigma_post_own_wr": 0.0264
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4062749214172363,
+          "val_acc": 0.873,
+          "test_acc": 0.8761842105263158,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3475,
+            "sigma_pooled_valid": 0.3645,
+            "sigma_within_row": 0.2982,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.02305,
+            "kl_std_dk": 0.00095,
+            "kl_std_temp": 0.00035,
+            "sigma_post_own": 0.0307,
+            "sigma_post_own_wr": 0.0264
+          }
+        }
+      ],
+      "wall_s": 160.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1021,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8782894736842105,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41807587814331054,
+          "val_acc": 0.8655,
+          "test_acc": 0.8676315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.418,
+            "sigma_pooled_valid": 0.438,
+            "sigma_within_row": 0.3113,
+            "entropy_own": 3.873,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0739,
+            "sigma_post_own_wr": 0.055
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.4021472587585449,
+          "val_acc": 0.8745,
+          "test_acc": 0.8782894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4389,
+            "sigma_pooled_valid": 0.4596,
+            "sigma_within_row": 0.3145,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0776,
+            "sigma_post_own_wr": 0.0556
+          }
+        }
+      ],
+      "wall_s": 168.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1021,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.878421052631579,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41829350662231446,
+          "val_acc": 0.8655,
+          "test_acc": 0.8678947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4132,
+            "sigma_pooled_valid": 0.4325,
+            "sigma_within_row": 0.3097,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0129,
+            "sigma_post_own_wr": 0.0097
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40224227905273435,
+          "val_acc": 0.8745,
+          "test_acc": 0.878421052631579,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4353,
+            "sigma_pooled_valid": 0.4561,
+            "sigma_within_row": 0.3141,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0136,
+            "sigma_post_own_wr": 0.0098
+          }
+        }
+      ],
+      "wall_s": 159.9
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1021,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8745,
+      "test_acc": 0.8782894736842105,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4182607727050781,
+          "val_acc": 0.8655,
+          "test_acc": 0.8678947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4152,
+            "sigma_pooled_valid": 0.4347,
+            "sigma_within_row": 0.3104,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0367,
+            "sigma_post_own_wr": 0.0274
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.40222940444946287,
+          "val_acc": 0.8745,
+          "test_acc": 0.8782894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4369,
+            "sigma_pooled_valid": 0.4577,
+            "sigma_within_row": 0.3143,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0386,
+            "sigma_post_own_wr": 0.0278
+          }
+        }
+      ],
+      "wall_s": 166.7
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1022,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.874,
+      "test_acc": 0.8739473684210526,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42278866958618166,
+          "val_acc": 0.872,
+          "test_acc": 0.8576315789473684,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4445,
+            "sigma_pooled_valid": 0.4251,
+            "sigma_within_row": 0.3117,
+            "entropy_own": 3.873,
+            "maxw_own": 0.0245,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0786,
+            "sigma_post_own_wr": 0.0551
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3961691665649414,
+          "val_acc": 0.874,
+          "test_acc": 0.8739473684210526,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.5236,
+            "sigma_pooled_valid": 0.4959,
+            "sigma_within_row": 0.3381,
+            "entropy_own": 3.87275,
+            "maxw_own": 0.02465,
+            "kl_std_dk": 0.0012,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0926,
+            "sigma_post_own_wr": 0.0598
+          }
+        }
+      ],
+      "wall_s": 225.5
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1022,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.874,
+      "test_acc": 0.8730263157894737,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42400307846069335,
+          "val_acc": 0.873,
+          "test_acc": 0.8572368421052632,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4362,
+            "sigma_pooled_valid": 0.4168,
+            "sigma_within_row": 0.3096,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0136,
+            "sigma_post_own_wr": 0.0097
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39681546020507813,
+          "val_acc": 0.874,
+          "test_acc": 0.8730263157894737,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.5147,
+            "sigma_pooled_valid": 0.4877,
+            "sigma_within_row": 0.3361,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0161,
+            "sigma_post_own_wr": 0.0105
+          }
+        }
+      ],
+      "wall_s": 248.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1022,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.874,
+      "test_acc": 0.8728947368421053,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42335940170288083,
+          "val_acc": 0.872,
+          "test_acc": 0.8577631578947369,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4395,
+            "sigma_pooled_valid": 0.42,
+            "sigma_within_row": 0.3105,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0388,
+            "sigma_post_own_wr": 0.0274
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3965423164367676,
+          "val_acc": 0.874,
+          "test_acc": 0.8728947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.5183,
+            "sigma_pooled_valid": 0.4911,
+            "sigma_within_row": 0.3369,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.0232,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0458,
+            "sigma_post_own_wr": 0.0298
+          }
+        }
+      ],
+      "wall_s": 229.4
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1023,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.878,
+      "test_acc": 0.8759210526315789,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42598332214355467,
+          "val_acc": 0.861,
+          "test_acc": 0.8605263157894737,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4365,
+            "sigma_pooled_valid": 0.4587,
+            "sigma_within_row": 0.3365,
+            "entropy_own": 3.87275,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0772,
+            "sigma_post_own_wr": 0.0595
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39317008590698244,
+          "val_acc": 0.878,
+          "test_acc": 0.8759210526315789,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4291,
+            "sigma_pooled_valid": 0.4561,
+            "sigma_within_row": 0.3323,
+            "entropy_own": 3.8728,
+            "maxw_own": 0.02455,
+            "kl_std_dk": 0.00117,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0759,
+            "sigma_post_own_wr": 0.0587
+          }
+        }
+      ],
+      "wall_s": 172.8
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1023,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.879,
+      "test_acc": 0.8760526315789474,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42823999404907226,
+          "val_acc": 0.8605,
+          "test_acc": 0.8610526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4336,
+            "sigma_pooled_valid": 0.4554,
+            "sigma_within_row": 0.3357,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00118,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0135,
+            "sigma_post_own_wr": 0.0105
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3936675300598145,
+          "val_acc": 0.879,
+          "test_acc": 0.8760526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4288,
+            "sigma_pooled_valid": 0.457,
+            "sigma_within_row": 0.3349,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.0223,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0134,
+            "sigma_post_own_wr": 0.0105
+          }
+        }
+      ],
+      "wall_s": 173.1
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1023,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.878,
+      "test_acc": 0.8760526315789474,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.42728194427490235,
+          "val_acc": 0.8615,
+          "test_acc": 0.8607894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4353,
+            "sigma_pooled_valid": 0.4572,
+            "sigma_within_row": 0.3363,
+            "entropy_own": 3.87405,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0385,
+            "sigma_post_own_wr": 0.0297
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39344637298583984,
+          "val_acc": 0.878,
+          "test_acc": 0.8760526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4293,
+            "sigma_pooled_valid": 0.457,
+            "sigma_within_row": 0.3341,
+            "entropy_own": 3.8741,
+            "maxw_own": 0.02315,
+            "kl_std_dk": 0.00119,
+            "kl_std_temp": 0.00044,
+            "sigma_post_own": 0.0379,
+            "sigma_post_own_wr": 0.0295
+          }
+        }
+      ],
+      "wall_s": 169.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1024,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8765,
+      "test_acc": 0.8731578947368421,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.40812660598754885,
+          "val_acc": 0.8735,
+          "test_acc": 0.8660526315789474,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3989,
+            "sigma_pooled_valid": 0.4071,
+            "sigma_within_row": 0.3079,
+            "entropy_own": 3.87305,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00101,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0705,
+            "sigma_post_own_wr": 0.0544
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.37801455307006837,
+          "val_acc": 0.8765,
+          "test_acc": 0.8731578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4204,
+            "sigma_pooled_valid": 0.4311,
+            "sigma_within_row": 0.3128,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00039,
+            "sigma_post_own": 0.0743,
+            "sigma_post_own_wr": 0.0553
+          }
+        }
+      ],
+      "wall_s": 199.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1024,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.876,
+      "test_acc": 0.8731578947368421,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4088454666137695,
+          "val_acc": 0.872,
+          "test_acc": 0.8648684210526316,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3927,
+            "sigma_pooled_valid": 0.4007,
+            "sigma_within_row": 0.3064,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00099,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0123,
+            "sigma_post_own_wr": 0.0096
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3783034553527832,
+          "val_acc": 0.876,
+          "test_acc": 0.8731578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4158,
+            "sigma_pooled_valid": 0.4264,
+            "sigma_within_row": 0.3119,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.013,
+            "sigma_post_own_wr": 0.0097
+          }
+        }
+      ],
+      "wall_s": 213.0
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1024,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8765,
+      "test_acc": 0.8731578947368421,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4085030899047852,
+          "val_acc": 0.873,
+          "test_acc": 0.8657894736842106,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3952,
+            "sigma_pooled_valid": 0.4033,
+            "sigma_within_row": 0.307,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.001,
+            "kl_std_temp": 0.00037,
+            "sigma_post_own": 0.0349,
+            "sigma_post_own_wr": 0.0271
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.378214973449707,
+          "val_acc": 0.8765,
+          "test_acc": 0.8731578947368421,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4177,
+            "sigma_pooled_valid": 0.4283,
+            "sigma_within_row": 0.3123,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00104,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0369,
+            "sigma_post_own_wr": 0.0276
+          }
+        }
+      ],
+      "wall_s": 208.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "standard",
+      "dk": 32,
+      "seed": 1025,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8695,
+      "test_acc": 0.8778947368421053,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.40997101211547854,
+          "val_acc": 0.8695,
+          "test_acc": 0.8671052631578947,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.3683,
+            "sigma_pooled_valid": 0.3809,
+            "sigma_within_row": 0.3027,
+            "entropy_own": 3.8731,
+            "maxw_own": 0.0244,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0651,
+            "sigma_post_own_wr": 0.0535
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39039825057983396,
+          "val_acc": 0.8695,
+          "test_acc": 0.8778947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "standard",
+            "sigma_raw": 0.4088,
+            "sigma_pooled_valid": 0.4149,
+            "sigma_within_row": 0.3121,
+            "entropy_own": 3.873,
+            "maxw_own": 0.02445,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0723,
+            "sigma_post_own_wr": 0.0552
+          }
+        }
+      ],
+      "wall_s": 198.3
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "dk",
+      "dk": 32,
+      "seed": 1025,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.868,
+      "test_acc": 0.8782894736842105,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.4102788505554199,
+          "val_acc": 0.8685,
+          "test_acc": 0.8669736842105263,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.3646,
+            "sigma_pooled_valid": 0.3771,
+            "sigma_within_row": 0.3016,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0114,
+            "sigma_post_own_wr": 0.0094
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.39097018432617187,
+          "val_acc": 0.868,
+          "test_acc": 0.8782894736842105,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "dk",
+            "sigma_raw": 0.4017,
+            "sigma_pooled_valid": 0.4084,
+            "sigma_within_row": 0.311,
+            "entropy_own": 3.8745,
+            "maxw_own": 0.02225,
+            "kl_std_dk": 0.00103,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0126,
+            "sigma_post_own_wr": 0.0097
+          }
+        }
+      ],
+      "wall_s": 207.6
+    },
+    {
+      "phase": "stage1recon",
+      "dataset": "agnews_stage1",
+      "variant": "temp",
+      "dk": 32,
+      "seed": 1025,
+      "arm": "",
+      "spec": "",
+      "vocab": 15471,
+      "epochs_run": 2,
+      "val_acc": 0.8685,
+      "test_acc": 0.8778947368421053,
+      "curve": [
+        {
+          "epoch": 1,
+          "val_loss": 0.41008280563354493,
+          "val_acc": 0.869,
+          "test_acc": 0.8675,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.3661,
+            "sigma_pooled_valid": 0.3788,
+            "sigma_within_row": 0.3022,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00097,
+            "kl_std_temp": 0.00036,
+            "sigma_post_own": 0.0324,
+            "sigma_post_own_wr": 0.0267
+          }
+        },
+        {
+          "epoch": 2,
+          "val_loss": 0.3907779121398926,
+          "val_acc": 0.8685,
+          "test_acc": 0.8778947368421053,
+          "probe": {
+            "gain": 1.0,
+            "softcap": 0.0,
+            "divisor": "temp",
+            "sigma_raw": 0.4046,
+            "sigma_pooled_valid": 0.4112,
+            "sigma_within_row": 0.3115,
+            "entropy_own": 3.87415,
+            "maxw_own": 0.0231,
+            "kl_std_dk": 0.00102,
+            "kl_std_temp": 0.00038,
+            "sigma_post_own": 0.0358,
+            "sigma_post_own_wr": 0.0275
+          }
+        }
+      ],
+      "wall_s": 198.8
+    }
+  ]
+}

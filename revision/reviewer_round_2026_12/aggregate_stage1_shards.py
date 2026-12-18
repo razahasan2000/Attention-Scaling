@@ -30,7 +30,7 @@ for v in ('dk','temp'):
     s=np.array([by['standard',i] for i in seeds]);t=np.array([by[v,i] for i in seeds]);d=s-t;n=len(d);m=float(d.mean());sd=float(d.std(ddof=1));se=sd/math.sqrt(n)
     if se==0: raise ValueError('degenerate paired variation; inspect exact outcomes')
     ci=lambda alpha:[float(m-stats.t.ppf(1-alpha/2,n-1)*se),float(m+stats.t.ppf(1-alpha/2,n-1)*se)]
-    x=d[np.abs(d)>1e-10];rank=np.rint(2*stats.rankdata(np.abs(x))).astype(int);total=int(rank.sum());obs=int(rank[x>0].sum());dp=np.zeros(total+1,dtype=np.int64);dp[0]=1
+    counts=np.rint(d*76).astype(int);assert np.allclose(d,counts/76,atol=1e-10);x=counts[counts!=0];rank=np.rint(2*stats.rankdata(np.abs(x))).astype(int);total=int(rank.sum());obs=int(rank[x>0].sum());dp=np.zeros(total+1,dtype=np.int64);dp[0]=1
     for k in rank:dp[k:]+=dp[:-k].copy()
     pw=float(dp[np.abs(2*np.arange(total+1)-total)>=abs(2*obs-total)].sum()/2**len(rank))
     plo=float(stats.t.sf((m+.5)/se,n-1));phi=float(stats.t.cdf((m-.5)/se,n-1))
