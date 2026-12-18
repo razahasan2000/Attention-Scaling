@@ -2,7 +2,7 @@
 
 Repository examined: `razahasan2000/Attention-Scaling`, baseline `main` at commit `f23e8655904c8befba5b409e9d157bb476b541cf` (10 December 2026). Source documents supplied by the authors: 31-page manuscript, 38-page supplement, Reviewer 1 (13 December), Reviewer 2 (18 December).
 
-**Status: WORK IN PROGRESS; not a submission-ready response.** The baseline public repository does not contain `revision/experiments/raw_results/results.jsonl`, although the supplementary reproduction instructions refer to it. The existing `revision/experiments/validation/revision_validation.json` reports 248 records; this is a *historical validation report*, not a substitute for the absent records. The Stage-1 per-seed records/checkpoints are acknowledged as missing. Do not assert reproduction or statistical confirmation until these files are supplied or experiments are rerun.
+**Status: retrospective baseline issue ledger.** See EXECUTION_STATUS.md for completed evidence and remaining scientific limitations. The baseline public repository does not contain `revision/experiments/raw_results/results.jsonl`, although the supplementary reproduction instructions refer to it. The existing `revision/experiments/validation/revision_validation.json` reports 248 records; this is a *historical validation report*, not a substitute for the absent records. The Stage-1 per-seed records/checkpoints are acknowledged as missing. Do not assert reproduction or statistical confirmation until these files are supplied or experiments are rerun.
 
 | Reviewer item | Evidence on public main | Problem | Required resolution |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Repository examined: `razahasan2000/Attention-Scaling`, baseline `main` at commi
 | R2 | Reviewer 2 explicitly has no remaining substantive requests | None | Thank reviewer; preserve substantive cautions |
 
 ## Additional independently observable issues
-- The public branch contains a `revision/code/runner_v2.py` that expects datasets in `data/processed` and a follow-up record archive; the latter is not published. Stage-1 reproduction is blocked until dataset inputs and exact splitting / tokenizer provenance are available.
+- The public branch contains a `revision/code/runner_v2.py` that expects datasets in `data/processed` and a follow-up record archive; the latter is not published. Exact historical checkpoint reproduction remains blocked. The independent 25-seed reconstruction has completed and archived its own inputs and splits.
 - The repository `results/stage3_operatingpoint.json` contains a `frontier.gpt2.error` entry describing a prior failed call, while a separate `results/frontier_gpt2.json` contains a GPT-2 evaluation summary. Keep both provenance trails distinct.
 - `revision/code/stats_reconstruct.py` expects `data/results/results.jsonl` unless `AS_LIVE_ROOT` is configured; the current repository stores baseline records under `results/results.jsonl`. This must be addressed in a reproducibility environment.
 - The correct third-order coefficient is **positive**. Write `A(b)=log(sum_j exp(b z_j))`, then `KL(P_b||P_(b+d))=A(b+d)-A(b)-d A'(b)=d² A''(b)/2+d³ A'''(b)/6+O(d⁴)`, where `A''=Var_P(z)` and `A'''=E_P[(z-E_P z)^3]`. This is exact for a fixed logit row and sufficiently small d.
@@ -30,8 +30,18 @@ Repository examined: `razahasan2000/Attention-Scaling`, baseline `main` at commi
 
 ## Verification commands
 ```bash
-python revision/reviewer_round_2026_12/audit_public_records.py
+python revision/reviewer_round_2026_12/verify_release_evidence.py
 python -m pytest tests/
 ```
 
 Do not overwrite raw records or merge revisions into `main` without verifying claims against archived experiment outputs.
+
+## Resolution (18 December 2026)
+
+- R1.1: 25/25 ZIP artifacts and 75 fresh matched runs; practical equivalence at the stated margin. Historical superiority withdrawn.
+- R1.2: positive cubic term verified; fixed-row KL separated from downstream performance.
+- R1.3: fresh within-row diagnostic and full matched GPT-2/GPT-2-medium perturbation records archived.
+- R1.4: archived four-seed and fresh exploratory eight-seed gains separated, with exact tests and both Holm families. Seven-seed regime and historical independent SST-2 claims withdrawn from inferential use because source records are absent.
+- R1.5: historical inactive cap runs withdrawn as active-cap evidence; eight fresh active cap runs archived, capped equivalence not established.
+- R1.6 and R2: terminology, causal-stage attribution, and evidence limits corrected in native Word revision proposals supplied separately to the author. These are not public manuscript files and are not a claim of editorial acceptance.
+- Read-only verification: original archive SHA-256 preserved, all 25 ZIPs verified, 75 reconstructed records and paired statistics regenerated, gain/cap counts verified.

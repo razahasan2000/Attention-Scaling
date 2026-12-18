@@ -1,6 +1,6 @@
 # December reviewer round: executed evidence and remaining gates
 
-Snapshot: 18 December 2026. **Not submission-ready.** All updates are on the reviewer audit branch; historical raw records and main are preserved.
+Snapshot: 18 December 2026. **Verified code/evidence release; separate author approval needed for journal submission.** Original historical raw records are preserved.
 
 ## Completed locally (real CPU compute)
 
@@ -31,11 +31,11 @@ Standard minus alternative. Holm adjustment within each family of two contrasts;
 
 Neither alternative differs significantly after Holm correction in the paired t or signed-rank tests. Both are equivalent within the specified margin in the new reconstruction. The historical 91.23% standard accuracy and +0.31 pp contrast are not reproduced; remove them from central empirical claims. Historical records remain missing.
 
-## Outstanding
+## Limitations and publication gates
 
 - Stage-1 original per-seed records/checkpoints and the pre-existing 248 follow-up raw records remain unavailable. A fresh 25-seed reconstruction (75 runs) uses the documented data scale and realised vocabulary 15,471; it is explicitly not exact historical checkpoint recovery.
 - Both full-size GPT-2 perplexity passes and both eight-sequence within-row diagnostics are complete.
-- Original editable manuscript DOCX matching the supplied PDF was unavailable. Section-specific tracked Word correction proposals are not a complete manuscript. The supplement tracked edits and point-by-point response are working drafts pending final cross-check and author review.
+- The authors supplied native manuscript and supplement DOCX files; full manuscript/supplement tracked revision proposals and a point-by-point response have been prepared separately from the public code repository. Author/editorial approval remains necessary before journal resubmission.
 - Other follow-up claims lacking source records (including extended seven-seed regime results and independent SST-2) cannot be certified by this audit alone. Avoid claiming that every historical follow-up run was recovered.
 
 ## Reproduce and finish
@@ -46,3 +46,7 @@ The manuscript describes a twelve-comparison gain-sweep family. Recomputed origi
 
 ### Additional verified checks
 The broad repository test suite initially had 52 passes and one failure in inter-head cosine similarity (flat vs unflattened broadcasting). Replacing the inconsistent normalization with flattened L2 normalization resolves the defect; a fresh complete run has **53 passed**, with one unrelated pytest plugin deprecation warning. New mask and seven row-invariance checks also pass. The initial failure log and after-fix log are both retained.
+
+### Release verification
+
+Run `python revision/reviewer_round_2026_12/verify_release_evidence.py` from repository root. It passed against all 25 ZIP checksums, 75 raw records and recomputed paired statistics; the original 467-record file is unchanged. The 12 overlapping local Stage-1 records are not counted as independent. See executed/release_evidence_check.log. The archived 53-test suite pass is retained; the release verification does not rerun training.

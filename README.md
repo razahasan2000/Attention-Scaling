@@ -4,7 +4,7 @@
 
 This repository contains the implementation, configurations, experiment runners, tests, result records, analysis utilities, and figures for the study. The manuscript and supplementary material are intended for separate journal publication and are **not stored in this repository**.
 
-> **December 2026 reviewer revision (work in progress).** See [executed evidence and outstanding gates](revision/reviewer_round_2026_12/EXECUTION_STATUS.md), [fresh raw records](revision/reviewer_round_2026_12/fresh_runs/results.jsonl), and the [Stage-1 reconstruction workflow](https://github.com/razahasan2000/Attention-Scaling/actions/runs/50290509632). Original Stage-1 seed records/checkpoints and historical follow-up raw records are missing. Do not treat historical summaries as verified independently reproduced findings. The current revision is not ready to merge.
+> **December 2026 reviewer audit.** All 25 jobs and 75 fresh Stage-1-scale records are verified. See [executed evidence](revision/reviewer_round_2026_12/EXECUTION_STATUS.md), [Stage-1 results](revision/reviewer_round_2026_12/executed/stage1_verified_report.md), [raw archives](revision/reviewer_round_2026_12/remote_shards/), and [reviewer tables](revision/reviewer_round_2026_12/executed/reviewer_tables.md). The original per-seed Stage-1/checkpoint and 248 historical follow-up records are unavailable; unsupported claims are withdrawn from central inference, not silently recovered.
 
 ## 1. Research overview
 
@@ -121,7 +121,7 @@ The pretrained-model evaluations swap the divisor at inference time without retr
 
 ### 3.3 Results interpretation
 
-The results are conditional on the operating point and experimental regime. The historical manuscript reports an unverified Stage 1 separation on AG News, which is excluded from the central empirical contribution pending independently completed reconstruction; the binary sentiment comparisons are not statistically distinguishable in the primary 2-epoch comparisons. The Stage 2 reduced-scale replica does not reproduce the Stage 1 AG News separation. Stage 3 investigates this difference by measuring and manipulating the raw-logit operating point.
+The verified 25-seed fresh AG News reconstruction gives 87.660526%, 87.641053%, and 87.640526% for standard, reciprocal, and temperature scaling, respectively. Standard-minus-alternative differences are +0.019474 and +0.020000 percentage points. Both Holm-adjusted paired t tests have p=0.058722; both TOST comparisons meet the ±0.5 pp equivalence margin. This does not reproduce the original 91.23% or +0.31 pp claims. The archived four-seed gain-32 and fresh eight-seed analyses are kept separate; the extension is exploratory. Historical cap-labelled records had inactive caps; fresh active-cap results supersede them. Fixed-row KL sensitivity does not predict downstream accuracy direction or magnitude.
 
 ## 4. Repository structure
 
@@ -359,7 +359,18 @@ python -m pytest tests/
 
 The tests cover attention scaling, causal masking, configuration handling, data preparation, head-dimension grids, early stopping, gradient paths, and seed matching.
 
-### 7.6 Existing figures and legacy figure-generation utility
+### 7.6 Verify the reviewer evidence and regenerate tables
+
+Run the read-only verification (requires NumPy and SciPy) from the repository root:
+
+```bash
+python revision/reviewer_round_2026_12/verify_release_evidence.py
+python revision/reviewer_round_2026_12/render_verified_tables.py
+```
+
+The check recomputes the 25-seed results from the archived ZIPs, verifies their hashes and the immutable 467-record original file, and checks fresh gain and cap counts. No paid runner or training is needed.
+
+### 7.7 Existing figures and legacy figure-generation utility
 
 The publication figures are already stored in [figures/](figures/). The current scripts/generate_figures.py utility expects legacy statistical-analysis JSON files under results/statistical_tests/; those files are not part of the current Stage 2/Stage 3 result layout. It should not be treated as the figure-generation step for the current replica pipeline.
 
@@ -376,7 +387,7 @@ python scripts/experiments/frontier_gpt2.py \
   --seqlen 128
 ```
 
-The results are written to results/frontier_gpt2.json.
+The historical results are written to results/frontier_gpt2.json. The corrected fresh intervention, baseline within-row diagnostics and full matched perplexity results are in revision/reviewer_round_2026_12; the fresh results use distinct inference samples and must not be mixed with historical pooled diagnostics.
 
 ### 8.2 Larger pretrained decoder models
 
@@ -397,7 +408,7 @@ The script can load WikiText-2 validation data through the Hugging Face datasets
 
 The current results/results.jsonl contains **467 run records**: 339 Stage 2 records and 128 Stage 3 matched-seed training records. The six pretrained GPT-2 evaluations are stored separately in results/frontier_gpt2.json.
 
-The manuscript's Stage 1 contributes a further 314 runs to the reported total of 787. Those Stage 1 runs are not represented as individual records in the current results/results.jsonl. The Stage 2 and Stage 3 files should therefore not be described as a complete per-run archive of all 787 experiments.
+The historical manuscript reported a further 314 Stage-1 runs in its manifest, but their individual raw records are unavailable. The 75 new reconstruction records and 32 fresh gain/cap records are archived separately; the historical 248 follow-up file is missing. Those Stage 1 runs are not represented as individual records in the current results/results.jsonl. The Stage 2 and Stage 3 files should therefore not be described as a complete per-run archive of all 787 experiments.
 
 The Stage 1 WikiText-2 values used the earlier v1 masking protocol and are superseded by the corrected causal-mask Stage 2 language-modelling results. They should not be interpreted as valid autoregressive language-modelling results.
 

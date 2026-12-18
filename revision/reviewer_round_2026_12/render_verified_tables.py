@@ -17,5 +17,5 @@ for r in csv.DictReader((D/'gpt2_ppl_progress.csv').open()):
  if r['complete']=='True':g.setdefault((r['model'],r['run_id'],r['tokens']),{})[r['variant']]=float(r['ppl_on_completed_prefix'])
 for (m,r,n),v in sorted(g.items()):
  if len(v)==3:s.append(f"| {m} | {r} | {n} | {v['standard']:.3f} | {v['dk']:.3f} | {v['temp']:.3f} |")
-s+=['','Incomplete prefixes are excluded from this table. The eight-sequence pilot is distinct from the 160-sequence full runs.','', '## Stage-1 progress', '', f"Completed fresh training records across all phases: {new['completed_records']}. Only complete 25-seed shards may support a final Stage-1 conclusion."]
+s+=['','Incomplete prefixes are excluded from this table. The eight-sequence pilot is distinct from the 160-sequence full runs.','', '## Stage-1 completed reconstruction', '', (D/'stage1_verified_report.md').read_text().split('\n',2)[2].strip(), '', 'The 12 local Stage-1 observations overlap the 75 remote reconstruction records; do not count them as independent seeds.']
 (D/'reviewer_tables.md').write_text('\n'.join(s)+'\n')
