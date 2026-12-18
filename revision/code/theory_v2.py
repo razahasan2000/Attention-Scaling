@@ -64,7 +64,7 @@ def softmax_var(z, b):
 
 def verify_second_order(sigma=0.6, n=64, reps=4000, b1=1.0, db=0.2):
     """E over P_{b1}[KL] vs 0.5 db^2 Var_{P_b1}[z] at small db (near-exact)."""
-    errs, vals = [], []
+    errs, vals, cubic_terms = [], [], []
     var_terms = []
     for _ in range(reps):
         z = rng.normal(0.0, sigma, n)
@@ -72,11 +72,11 @@ def verify_second_order(sigma=0.6, n=64, reps=4000, b1=1.0, db=0.2):
         kl = exact_kl(z, b1, b1 + db)
         V, k3, _ = softmax_var(z, b1)
         approx = 0.5 * db ** 2 * V
-        vals.append(kl); errs.append(kl - approx); var_terms.append(V)
+        vals.append(kl); errs.append(kl - approx); var_terms.append(V); cubic_terms.append(db ** 3 * k3 / 6)
     out = {
         "mean_KL": float(np.mean(vals)), "mean_second_order": float(np.mean(var_terms)) * 0.5 * db ** 2,
         "mean_residual": float(np.mean(errs)),
-        "mean_cubic_term": float(db ** 3 / 6 * np.mean([softmax_var(rng.normal(0, sigma, n), b1)[1] for _ in range(reps)])),
+        "mean_cubic_term": float(np.mean(cubic_terms)),
         "relative_residual_pct": float(100 * np.mean(errs) / np.mean(vals)),
     }
     return out
@@ -105,6 +105,8 @@ def mc_within_row(sigma, n, rho=0.0, dist="gaussian", reps=200000):
              "dk_vs_temp": (b_dk, b_tp)}
     kl = {k: [] for k in pairs}
     k3_raw = []
+    tilted_second = {k: [] for k in pairs}
+    tilted_third = {k: [] for k in pairs}
     s2r = []
     for _ in range(reps):
         if dist == "gaussian":
@@ -134,6 +136,9 @@ def mc_within_row(sigma, n, rho=0.0, dist="gaussian", reps=200000):
         k3_raw.append(float(np.mean((z - z.mean()) ** 3)))
         for k, (b1, b2) in pairs.items():
             kl[k].append(exact_kl(z, b1, b2))
+            v, k3, _ = softmax_var(z, b1)
+            tilted_second[k].append(0.5 * (b2-b1)**2 * v)
+            tilted_third[k].append((b2-b1)**3 * k3/6)
     out = {"mean_within_row_var": float(np.mean(s2r)),
            "sigma_wr": float(np.sqrt(np.mean(s2r))),
            "mean_central_third_moment": float(np.mean(k3_raw))}
@@ -142,14 +147,16 @@ def mc_within_row(sigma, n, rho=0.0, dist="gaussian", reps=200000):
         b1, b2 = pairs[k]
         law_raw = 0.5 * (b2 - b1) ** 2 * sigma ** 2 * (1 - 1 / n)
         law_wr = 0.5 * (b2 - b1) ** 2 * out["mean_within_row_var"]
-        # second + cubic correction: KL ~ 0.5 db^2 s2r + db^3/6 * kappa3_row
-        law_cubic = law_wr + (b2 - b1) ** 3 / 6.0 * out["mean_central_third_moment"]
+        # Local expansion at beta1 requires tilted cumulants, not uniform row moments.
+        local_second = float(np.mean(tilted_second[k]))
+        law_cubic = local_second + float(np.mean(tilted_third[k]))
         out[k] = {"KL_MC": float(klv.mean()), "KL_sd": float(klv.std()),
                   "law_raw_sigma": float(law_raw), "law_within_row": float(law_wr),
-                  "law_within_row_cubic": float(max(law_cubic, 0.0)),
+                  "law_tilted_second": local_second,
+                  "law_tilted_cubic": float(law_cubic),
                   "ratio_MC_over_law_raw": float(klv.mean() / law_raw) if law_raw > 0 else None,
                   "ratio_MC_over_law_wr": float(klv.mean() / law_wr) if law_wr > 0 else None,
-                  "ratio_MC_over_law_cubic": float(klv.mean() / law_cubic) if law_cubic > 0 else None}
+                  "ratio_MC_over_law_tilted_cubic": float(klv.mean() / law_cubic) if law_cubic > 0 else None}
     return out
 
 
